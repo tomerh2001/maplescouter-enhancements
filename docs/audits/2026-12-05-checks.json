@@ -69,5 +69,36 @@
       "version": "1.7.20",
       "sha256": "997fb43a0008e32efb4171ad93d193bd8c2378ec2fd71b61524a7edf5acb71c4"
     }
+  },
+  "release": {
+    "commit": "0d99ae40451d440301618430f8378a09384bb19c",
+    "url": "https://github.com/tomerh2001/maplescouter-enhancements/releases/tag/v1.7.20",
+    "workflowRun": 47441685278,
+    "notesMatchChangelog": true,
+    "firefoxNotesMatchChangelog": true,
+    "reviewerSourceVerified": true,
+    "jobs": {
+      "release": "success",
+      "prepare": "success",
+      "chrome": "success",
+      "firefox": "failure"
+    },
+    "receipts": [
+      {
+        "store": "chrome",
+        "version": "1.7.20",
+        "state": "PENDING_REVIEW",
+        "publishType": "DEFAULT_PUBLISH"
+      }
+    ],
+    "firefoxFailure": {
+      "accepted": false,
+      "attempts": 2,
+      "status": 403,
+      "method": "POST",
+      "path": "/api/v5/addons/upload/",
+      "submissionReceiptCreated": false,
+      "dashboard": "Mozilla authenticator code required after existing Google sign-in; underlying upload rejection not yet diagnosed"
+    }
   }
 }
