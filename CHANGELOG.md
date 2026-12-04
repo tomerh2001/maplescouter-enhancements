@@ -6,6 +6,15 @@ Every release must have a completed entry here before its version is published. 
 
 ## [Unreleased]
 
+## [1.7.20] - 2026-12-05
+
+- Translated new Potential and Bonus Stat efficiency labels, per-level stat options, Flame break-even prices and Soul Amplification validation messages.
+- Translated the Hide Character Name control, Pocket Item category and changing Critical Rate warnings.
+- Translated billboard request durations, free-day allowances, commercial pricing, payment status and request history. Changing amounts retain their original values and controls.
+- Protected user-written billboard messages from both translation passes.
+
+[Full diff](https://github.com/tomerh2001/maplescouter-enhancements/compare/v1.7.19...v1.7.20)
+
 ## [1.7.19] - 2026-11-19
 
 - Translated the new Training Grounds-adjusted DPS tooltip, including season, verified record counts and cooldown-reduction curves.

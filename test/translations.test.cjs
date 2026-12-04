@@ -62,7 +62,7 @@ test('boss-plan translation keeps the React span attached across repeated A/B ch
   const c = vm.createContext({
     HANGUL: /[가-힣]/, inOwnUi: () => false, location: {pathname: '/en/manual/result'},
     clarifiedControlLabel: () => null, isPlayerNameContext: () => false,
-    translateDpsFragment: () => false, translateEquipmentSummaryFragment: () => false, translateStatisticsFragment: () => false, translateDurationFragment: () => false, translateRankingSeason: () => false,
+    translateBillboardAmount: () => false, translateDpsFragment: () => false, translateEquipmentSummaryFragment: () => false, translateStatisticsFragment: () => false, translateDurationFragment: () => false, translateRankingSeason: () => false,
     rankingSeason: () => null, translateSoulMeasure: () => false,
     translateRewardFragment: () => false, translateString: ctx.translateString, BADGE_TITLES: {},
   });
@@ -425,7 +425,7 @@ test('ranking tabs translate split season nodes without replacing them', () => {
 });
 
 test('Soul reroll and stage phrases retain all React-owned nodes during numeric updates', () => {
-  const h = vm.createContext({ location: { pathname: '/en/simulator/soul' }, inOwnUi: () => false });
+  const h = vm.createContext({ location: { pathname: '/en/simulator/soul' }, inOwnUi: () => false, isPlayerNameContext: () => false });
   vm.runInContext(source.slice(source.indexOf('  var soulMeasures'), source.indexOf('  var ATTRS')), h);
   for (const [prefix, suffix, expected] of [['소울 증폭 ', '단계', 'Soul Amplification stage '], ['재설정 ', '회', 'Reroll ×']]) {
     const parts = [prefix, '1', suffix].map(nodeValue => ({nodeType: 3, nodeValue}));
@@ -543,4 +543,68 @@ test('locked Prime Cube message translates changing prices without changing thei
     assert.equal(ctx.translateString('프라임 큐브 사용 중 — 첫 번째 옵션이 고정되며 1회 '+price+' 메소가 적용됩니다'),
       'Prime Cube: first line locked. Cost per use: '+mesos+' mesos.');
   }
+});
+
+test('December interface copy preserves values and interpolation tokens', () => {
+  for (const [ko, en] of Object.entries(read('data/overrides/2026-12-05.json'))) {
+    assert.equal(patch[ko], en, ko);
+    assert.equal(ctx.translateString(ko), en, ko);
+    assert.deepEqual(en.match(/\d+(?:,\d{3})*(?:\.\d+)?/g), ko.match(/\d+(?:,\d{3})*(?:\.\d+)?/g), ko);
+    assert.deepEqual((en.match(/{{[^}]+}}/g)||[]).sort(), (ko.match(/{{[^}]+}}/g)||[]).sort(), ko);
+    assert.ok(ctx.translateString(en) === null || ctx.translateString(en) === en, en);
+  }
+});
+
+test('changing efficiency values and billboard charges keep their numeric meaning', () => {
+  for (const [ko,en] of [
+    ['9레벨당 STR +2','STR +2 per 9 levels'],
+    ['렙9당 DEX +1','DEX +1 per 9 levels'],
+    ['심환불 1개 19,999,999메소 이하이면 메소 재설정보다 이득','1 Abyss Flame at 19,999,999 mesos or less costs less than meso rerolls.'],
+    ['목표 달성 시 평균 · 2추 대비 보총뎀','Average at target · Boss Damage + Damage vs. Flame 2'],
+    ['목표 달성 시 평균 · 템피','Average at target · Equipment HP'],
+    ['게재 일수는 1~30일로 입력해 주세요.','Display duration must be 1–30 days.'],
+    ['전광판 신청 · 이번 달 무료 15일 남음','Billboard request · 15 free days remaining this month'],
+    ['전광판 신청 · 이번 달 무료 0일 남음','Billboard request · 0 free days remaining this month'],
+    ['영리 · 무료 미적용 · 5일 × 30,000','Commercial · No free days · 5 days × 30,000 KRW'],
+    ['무료 3일 + 유료 4일 × 5,000','Free: 3 days + Paid: 4 days × 5,000 KRW'],
+    ['무료 2일','Free: 2 days'],
+    [' · 유료 4일 20,000원 · 입금 확인 전',' · Paid: 4 days, 20,000 KRW · Payment not confirmed'],
+    [' · 유료 4일 20,000원 · 입금 확인됨',' · Paid: 4 days, 20,000 KRW · Payment confirmed'],
+    ['현재 인게임 크리티컬 확률이 99.5%입니다.','Current in-game Critical Rate: 99.5%.'],
+    ['현재 인게임(Boss) 크리티컬 확률이 101%입니다.','Current in-game Critical Rate (Boss): 101%.'],
+  ]) {
+    assert.equal(ctx.translateString(ko), en, ko);
+    assert.deepEqual((en.match(/[\d,.]+/g)||[]).filter(s=>/\d/.test(s)).sort(), (ko.match(/[\d,.]+/g)||[]).filter(s=>/\d/.test(s)).sort(), ko);
+    assert.ok(ctx.translateString(en) === null || ctx.translateString(en) === en, en);
+  }
+  for (const text of ['원','9레벨당 친구','무료 3일 친구','영리 사용자']) assert.equal(ctx.builtinRules(text,{dict}),null,text);
+});
+
+test('billboard amount units stay scoped and preserve live number nodes', () => {
+  const c=vm.createContext({location:{pathname:'/en/info'}});
+  vm.runInContext(source.slice(source.indexOf('  function translateBillboardAmount('),source.indexOf('  // The DPS reference row')),c);
+  const dialog={textContent:'Billboard request'},parent={closest:()=>dialog};
+  const value={nodeType:3,nodeValue:'30,000'};
+  const unit={nodeType:3,nodeValue:'원',previousSibling:value,parentElement:parent};
+  assert.equal(c.translateBillboardAmount(unit),true);
+  assert.equal(unit.nodeValue,' KRW');assert.equal(value.nodeValue,'30,000');
+  value.nodeValue='60,000';assert.equal(c.translateBillboardAmount(unit),false);assert.equal(value.nodeValue,'60,000');
+  unit.nodeValue='일';value.nodeValue='2';assert.equal(c.translateBillboardAmount(unit),true);assert.equal(unit.nodeValue,' days');
+  const amount={nodeValue:'90,000원',parentElement:parent};assert.equal(c.translateBillboardAmount(amount),true);assert.equal(amount.nodeValue,'90,000 KRW');
+  unit.nodeValue='원';dialog.textContent='Unrelated dialog';assert.equal(c.translateBillboardAmount(unit),false);
+  dialog.textContent='Billboard request';c.location.pathname='/en/input';assert.equal(c.translateBillboardAmount(unit),false);
+});
+
+test('billboard user messages remain untouched by the UI translator', () => {
+  const c=vm.createContext({location:{pathname:'/en/info'},inOwnUi:()=>false,HANGUL:/[가-힣]/});
+  vm.runInContext(source.slice(source.indexOf('  function isPlayerNameContext('),source.indexOf('  // Compact boss-viability')),c);
+  vm.runInContext(source.slice(source.indexOf('  function normKey('),source.indexOf('  var ATTRS')),c);
+  // The message deliberately matches a UI translation: the earlier element
+  // pass must preserve it, not just the later individual text-node pass.
+  const raw='현재 인게임 크리티컬 확률이 {{crit}}%입니다.';
+  const p={closest:()=>({}),matches:s=>s==='span.min-w-0.flex-1.truncate.text-xs',children:[],textContent:raw};
+  assert.equal(c.isPlayerNameContext({parentElement:p}),true);
+  c.tryElementTranslate(p,{dict});assert.equal(p.textContent,raw);
+  c.location.pathname='/en/cube-fire';assert.equal(c.isPlayerNameContext({parentElement:p}),false);
+  c.tryElementTranslate(p,{dict});assert.equal(p.textContent,dict[raw]);
 });

@@ -1,0 +1,73 @@
+{
+  "checked_at": "2026-12-04T22:48:21.082670+00:00",
+  "checks": [
+    {
+      "name": "firefox",
+      "status": 200,
+      "version": "1.7.19"
+    },
+    {
+      "name": "chrome",
+      "status": 200,
+      "version": [
+        "Version 1.7.19 Updated November 19, 2026 Flag concern Offered by tomerh2001 Size 1.12MiB Langu"
+      ]
+    },
+    {
+      "name": "cloud-options",
+      "status": 204,
+      "headers": {
+        "Access-Control-Allow-Headers": "Content-Type, If-Match, If-None-Match, X-Confirm",
+        "Access-Control-Allow-Methods": "GET, HEAD, PUT, DELETE, OPTIONS",
+        "Access-Control-Allow-Origin": "*",
+        "Access-Control-Expose-Headers": "ETag, Retry-After, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset",
+        "Access-Control-Max-Age": "86400"
+      }
+    }
+  ],
+  "version": "1.7.20",
+  "tests": {
+    "passed": 216,
+    "failed": 0
+  },
+  "firefoxLint": {
+    "errors": 0,
+    "notices": 0,
+    "warnings": 11
+  },
+  "scan": {
+    "routes": 76,
+    "activeChunks": 193,
+    "changedChunks": 84,
+    "removedChunks": 83,
+    "remainingExplainedFragments": 37,
+    "parseFailures": [],
+    "crawlFailures": []
+  },
+  "classAssets": {
+    "classes": 54,
+    "urls": 649,
+    "successfulImages": 641,
+    "expectedUnreleased404s": [
+      "/hexaskill/Hayato_12.png",
+      "/hexaskill/Lynn_12.png",
+      "/hexaskill/Moxuan_12.png",
+      "/hexaskill/Kanna_12.png",
+      "/hexaskill/Sia_12.png",
+      "/hexaskill/Erel_12.png",
+      "/hexaskill/Erel_8.png",
+      "/hexaskill/Erel_9.png"
+    ],
+    "unexpected": []
+  },
+  "packages": {
+    "maplescouter-en-fix-extension.zip": {
+      "version": "1.7.20",
+      "sha256": "42bd292445b73bd96e33252c78382fdfa628d2525b6772804483761c182183be"
+    },
+    "maplescouter-en-fix-firefox.zip": {
+      "version": "1.7.20",
+      "sha256": "997fb43a0008e32efb4171ad93d193bd8c2378ec2fd71b61524a7edf5acb71c4"
+    }
+  }
+}

@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         MapleScouter Enhancements
 // @namespace    https://github.com/tomerh2001/maplescouter-en-fix
-// @version      1.7.19
+// @version      1.7.20
 // @description  Full GMS English for maplescouter.com, a character picker with auto-save, cloud sync by IGN and history on the Character page, and it remembers your language and server and removes ads.
 // @author       tomerh2001
 // @license      MIT
@@ -376,6 +376,28 @@
 
   // Built-in dynamic rules — run after dict/JSON rules miss.
   function builtinRules(t, d) {
+    var criticalWarning = t.match(/^현재 인게임(?:\((.+)\))? 크리티컬 확률이 ([\d.]+)%입니다\.$/);
+    if (criticalWarning) return 'Current in-game Critical Rate' +
+      (criticalWarning[1] ? ' (' + (d.dict[criticalWarning[1]] || criticalWarning[1]) + ')' : '') + ': ' + criticalWarning[2] + '%.';
+    var perLevel = t.match(/^(?:9레벨당|렙9당) (STR|DEX|INT|LUK)\s*\+([\d.]+)$/);
+    if (perLevel) return perLevel[1] + ' +' + perLevel[2] + ' per 9 levels';
+    var flamePrice = t.match(/^심환불 1개 ([\d,]+)메소 이하이면 메소 재설정보다 이득$/);
+    if (flamePrice) return '1 Abyss Flame at ' + flamePrice[1] + ' mesos or less costs less than meso rerolls.';
+    var flameAverage = t.match(/^목표 달성 시 평균 · (1추|2추|템피|주스탯)( 대비 보총뎀)?$/);
+    if (flameAverage) return 'Average at target · ' + (flameAverage[2] ? 'Boss Damage + Damage vs. ' : '') +
+      (d.dict[flameAverage[1]] || flameAverage[1]);
+    var displayDays = t.match(/^게재 일수는 1~(\d+)일로 입력해 주세요\.$/);
+    if (displayDays) return 'Display duration must be 1–' + displayDays[1] + ' days.';
+    var freeDays = t.match(/^전광판 신청 · 이번 달 무료 (\d+)일 남음$/);
+    if (freeDays) return 'Billboard request · ' + freeDays[1] + ' free days remaining this month';
+    var billboardCost = t.match(/^영리 · 무료 미적용 · (\d+)일 × ([\d,]+)$/);
+    if (billboardCost) return 'Commercial · No free days · ' + billboardCost[1] + ' days × ' + billboardCost[2] + ' KRW';
+    billboardCost = t.match(/^무료 (\d+)일(?: \+ 유료 (\d+)일 × ([\d,]+))?$/);
+    if (billboardCost) return 'Free: ' + billboardCost[1] + ' days' +
+      (billboardCost[2] ? ' + Paid: ' + billboardCost[2] + ' days × ' + billboardCost[3] + ' KRW' : '');
+    billboardCost = t.match(/^· 유료 (\d+)일 ([\d,]+)원(?: · (입금 확인됨|입금 확인 전))?$/);
+    if (billboardCost) return '· Paid: ' + billboardCost[1] + ' days, ' + billboardCost[2] + ' KRW' +
+      (billboardCost[3] ? (billboardCost[3] === '입금 확인됨' ? ' · Payment confirmed' : ' · Payment not confirmed') : '');
     var primeCost = t.match(/^프라임 큐브 사용 중 — 첫 번째 옵션이 고정되며 1회 ([\d,.\s경조억천만]+) 메소가 적용됩니다$/);
     if (primeCost) {
       var mesos = koreanNumberToEnglish(primeCost[1]);
@@ -1264,6 +1286,9 @@
   // /info?name=X and in the live-search ticker rows — skip those contexts entirely.
   function isPlayerNameContext(node) {
     var p = node.parentElement;
+    // Billboard request history contains user-authored messages, not UI copy.
+    if (/^\/en\/info\/?$/.test(location.pathname) && p && p.closest &&
+        p.closest('[role="dialog"]') && p.matches && p.matches('span.min-w-0.flex-1.truncate.text-xs')) return true;
     for (var i = 0; i < 5 && p; i++, p = p.parentElement) {
       if (p.tagName === 'A' && /[?&]name=/.test(p.getAttribute('href') || '')) return true;
       var cls = (p.className || '').toString();
@@ -1314,6 +1339,7 @@
     var clarified = clarifiedControlLabel(v, label && label.htmlFor, location.pathname);
     if (clarified) { if (v !== clarified) node.nodeValue = clarified; return; }
     if (isPlayerNameContext(node)) return;
+    if (translateBillboardAmount(node)) return;
     if (translateDpsFragment(node)) return;
     if (translateEquipmentSummaryFragment(node)) return;
     if (translateStatisticsFragment(node)) return;
@@ -1329,6 +1355,24 @@
     if (BADGE_TITLES[shown] && node.parentElement && !node.parentElement.title) {
       node.parentElement.title = BADGE_TITLES[shown];
     }
+  }
+
+  // Currency and day units are ambiguous outside this request dialog. Keep
+  // each React-owned value node in place so changing the duration still works.
+  function translateBillboardAmount(node) {
+    if (!/^\/en\/info\/?$/.test(location.pathname)) return false;
+    var p = node.parentElement, dialog = p && p.closest('[role="dialog"]');
+    if (!dialog || !/전광판 신청|Billboard request/i.test(dialog.textContent)) return false;
+    var amount = node.nodeValue.match(/^([\d,]+)원$/);
+    if (amount) { node.nodeValue = amount[1] + ' KRW'; return true; }
+    var previous = node.previousSibling;
+    if (node.nodeValue === '원' && previous && previous.nodeType === 3 && /^[\d,]+$/.test(previous.nodeValue)) {
+      node.nodeValue = ' KRW'; return true;
+    }
+    if (node.nodeValue === '일' && previous && previous.nodeType === 3 && /^\d+$/.test(previous.nodeValue)) {
+      node.nodeValue = ' days'; return true;
+    }
+    return false;
   }
 
   // The DPS reference row is four React-owned text nodes: season, separator,
@@ -1478,7 +1522,7 @@
   var elAttempts = new WeakMap();
 
   function tryElementTranslate(el, d) {
-    if (inOwnUi(el)) return;
+    if (inOwnUi(el) || isPlayerNameContext({parentElement: el})) return;
     // This simulator replaces its unamplified card with a Potential card on
     // success. Preserve React's child nodes; its messages are translated by
     // the text-node layer and the stage/count handler above.
