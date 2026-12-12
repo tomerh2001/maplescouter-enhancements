@@ -1,0 +1,29 @@
+{
+  "version": "1.7.21",
+  "sourceCommit": "571ba826dbccdc59a4a17fb2066c0df3aa043ed1",
+  "workflow": "https://github.com/tomerh2001/maplescouter-enhancements/actions/runs/49022824108",
+  "tests": 220,
+  "firefoxLint": {
+    "errors": 0,
+    "notices": 0,
+    "warnings": 11
+  },
+  "releaseNotesMatch": true,
+  "sourceArchiveVerified": true,
+  "receipts": {
+    "chrome": {
+      "store": "chrome",
+      "version": "1.7.21",
+      "state": "PENDING_REVIEW",
+      "publishType": "DEFAULT_PUBLISH"
+    },
+    "firefox": {
+      "store": "firefox",
+      "version": "1.7.21",
+      "state": "PENDING_REVIEW",
+      "versionId": 6849220,
+      "channel": "listed",
+      "sourceAttached": true
+    }
+  }
+}
