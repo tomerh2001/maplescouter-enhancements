@@ -62,7 +62,7 @@ test('boss-plan translation keeps the React span attached across repeated A/B ch
   const c = vm.createContext({
     HANGUL: /[가-힣]/, inOwnUi: () => false, location: {pathname: '/en/manual/result'},
     clarifiedControlLabel: () => null, isPlayerNameContext: () => false,
-    translateBillboardAmount: () => false, translateDpsFragment: () => false, translateEquipmentSummaryFragment: () => false, translateStatisticsFragment: () => false, translateDurationFragment: () => false, translateRankingSeason: () => false,
+    translateUpgradeFragment: () => false, translateBillboardAmount: () => false, translateDpsFragment: () => false, translateEquipmentSummaryFragment: () => false, translateStatisticsFragment: () => false, translateDurationFragment: () => false, translateRankingSeason: () => false,
     rankingSeason: () => null, translateSoulMeasure: () => false,
     translateRewardFragment: () => false, translateString: ctx.translateString, BADGE_TITLES: {},
   });
@@ -607,4 +607,63 @@ test('billboard user messages remain untouched by the UI translator', () => {
   c.tryElementTranslate(p,{dict});assert.equal(p.textContent,raw);
   c.location.pathname='/en/cube-fire';assert.equal(c.isPlayerNameContext({parentElement:p}),false);
   c.tryElementTranslate(p,{dict});assert.equal(p.textContent,dict[raw]);
+});
+
+test('December equipment and simulator copy preserves interpolation and numeric meaning', () => {
+  const convertedUnits = new Set(['메소 재설정 · 1회 300만 메소','예산 (억 메소)','예산(억)메소']);
+  for (const [ko,en] of Object.entries(read('data/overrides/2026-12-12.json'))) {
+    assert.equal(patch[ko],en,ko);
+    assert.equal(ctx.translateString(ko),en,ko);
+    assert.doesNotMatch(en,/[가-힣]/,ko);
+    assert.deepEqual((en.match(/{{[^}]+}}/g)||[]).sort(),(ko.match(/{{[^}]+}}/g)||[]).sort(),ko);
+    if (!convertedUnits.has(ko)) assert.deepEqual(en.match(/\d+(?:,\d{3})*(?:\.\d+)?/g),ko.match(/\d+(?:,\d{3})*(?:\.\d+)?/g),ko);
+    assert.ok(ctx.translateString(en) === null || ctx.translateString(en) === en,en);
+  }
+  assert.equal(ctx.koreanNumberToEnglish('300만'),'3,000,000');
+  assert.equal(ctx.koreanNumberToEnglish('1억'),'100,000,000');
+  assert.match(patch['메소 재설정 · 1회 300만 메소'],/3,000,000 mesos per use/);
+  assert.equal(patch['예산 (억 메소)'],'Budget (100M mesos)');
+});
+
+test('equipment diagnostic templates translate changing sample ranges and flame references', () => {
+  for (const [ko,en] of [
+    ['10만 근처 표본 (9.5만~10.5만)','Samples near 100,000 (95,000–105,000)'],
+    ['8.5만 근처 표본 (표본 부족 · 표본 적음)','Samples near 85,000 (Insufficient samples · Small sample)'],
+    ['13.5만 근처 표본 (12만~14만 · 표본 적음)','Samples near 135,000 (120,000–140,000 · Small sample)'],
+    ['1추 환산 (실제 2추)','Flame 1 equivalent (actual: Flame 2)'],
+    ['1추 환산 (실제 공마추옵 없음)','Flame 1 equivalent (actual: No ATT/MATT Bonus Stats)'],
+    ['렙제 보정 (보정 전 1,234급)','Level-adjusted (before adjustment: 1,234)'],
+    ['칠흑 · 교체 시 추가 (장비 1개 기준)\nHP +500','Pitched Boss · Gained on replacement (per 1 item)\nHP +500'],
+    ['광휘 · 교체 시 감소 (장비 1개 기준)\nHP -500','Brilliant Boss · Lost on replacement (per 1 item)\nHP -500'],
+    ['스타포스 수치 비교','Star Force Stat Comparison'],
+  ]) {
+    assert.equal(ctx.translateString(ko),en,ko);
+    assert.ok(ctx.translateString(en) === null || ctx.translateString(en) === en,en);
+  }
+  for (const text of ['추','위 ','성 → ','1추친구','10만 근처 캐릭터']) assert.equal(ctx.builtinRules(text,{dict}),null,text);
+});
+
+test('new API refresh warning retains changing critical rates and setting labels', () => {
+  for (const setting of ['', '(Boss)']) for (const crit of ['99.5','101']) {
+    const ko='API 갱신 세팅기준'+setting+' 크리티컬 확률이 '+crit+'%입니다.(경고문과 달리 인게임이 100%라면 캐시샵 접속 후 갱신 버튼을 눌러주세요.)';
+    const en='Critical Rate at the last API refresh'+(setting?' '+setting:'')+': '+crit+'%. If the in-game value is 100%, enter the Cash Shop, then refresh.';
+    assert.equal(ctx.translateString(ko),en);
+    assert.deepEqual(en.match(/[\d.]+%/g),ko.match(/[\d.]+%/g));
+  }
+});
+
+test('upgrade and budget fragments retain live value nodes and stay scoped', () => {
+  const c=vm.createContext({location:{pathname:'/en/starforce'}});
+  vm.runInContext(source.slice(source.indexOf('  function translateUpgradeFragment('),source.indexOf('  // Currency and day units')),c);
+  const parts=['예산 내 ','17','성 → ','22','성 달성 확률 '].map(nodeValue=>({nodeType:3,nodeValue}));
+  const p={tagName:'P',getAttribute:()=> 'polite',childNodes:parts,closest:()=>true};
+  parts.forEach((n,i)=>{n.parentElement=p;n.previousSibling=parts[i-1];c.translateUpgradeFragment(n);});
+  assert.equal(parts.map(n=>n.nodeValue).join(''),'Within budget: 17★ → 22★ success probability: ');
+  parts[1].nodeValue='18';parts[3].nodeValue='25';parts.forEach(n=>c.translateUpgradeFragment(n));
+  assert.equal(parts.map(n=>n.nodeValue).join(''),'Within budget: 18★ → 25★ success probability: ');
+  assert.equal(p.childNodes,parts);
+  c.location.pathname='/en/info';parts[2].nodeValue='위 · ';
+  assert.equal(c.translateUpgradeFragment(parts[2]),true);assert.equal(parts[2].nodeValue,'. · ');
+  parts[2].nodeValue='위 ';c.location.pathname='/en/input';assert.equal(c.translateUpgradeFragment(parts[2]),false);
+  c.location.pathname='/en/info';parts[1].nodeValue='IGN';assert.equal(c.translateUpgradeFragment(parts[2]),false);
 });

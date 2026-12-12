@@ -6,6 +6,16 @@ Every release must have a completed entry here before its version is published. 
 
 ## [Unreleased]
 
+## [1.7.21] - 2026-12-12
+
+- Translated equipment diagnostics, upgrade paths, set-bonus comparisons, sample ranges and equipment-creation messages.
+- Translated new Potential, Bonus Stat and Star Force budget controls, target probabilities and validation messages.
+- Translated API-refresh Critical Rate warnings, level-30 Enhancement Core mode and Link Skill optimization preferences.
+- Kept changing equipment ranks and Star Force counts attached to the site's existing controls. Korean large-number units retain their numeric meaning.
+- Allowed Star Force budget results to wrap on narrow cards so star counts and probability ranges remain visible.
+
+[Full diff](https://github.com/tomerh2001/maplescouter-enhancements/compare/v1.7.20...v1.7.21)
+
 ## [1.7.20] - 2026-12-05
 
 - Translated new Potential and Bonus Stat efficiency labels, per-level stat options, Flame break-even prices and Soul Amplification validation messages.

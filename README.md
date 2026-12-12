@@ -45,6 +45,7 @@ See the [maintenance runbook](docs/WEEKLY-MAINTENANCE.md) and [audit reports](do
 ## Features
 
 ### Translations
+- **Equipment diagnostics and upgrade paths:** set-bonus changes, equipment comparisons, sample ranges and creation messages display in English. Simulator budget results keep their numeric values and wrap on narrow cards.
 - **Current simulator and account UI:** Potential tiers, Bonus Stat efficiency, Soul Amplification, Critical Rate warnings and billboard request charges display in English. Changing values retain their original controls, and user-written messages stay untouched.
 - **DPS and equipment summaries:** Training Grounds-adjusted DPS explanations, live season/record counts, and equipment drop/meso summaries display in English.
 - **New statistics and game pages:** Sharenian Culvert and Legion Arena labels, changing scores and season headings are translated. Culvert chart labels and class rows fit desktop and phone layouts.

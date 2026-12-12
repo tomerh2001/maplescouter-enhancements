@@ -25,5 +25,14 @@
   "천": "Korean-only numeric suffix in the ranking delta formatter. Its English branch uses toLocaleString('en-US'); do not globally replace a single syllable.",
   "확인 칸에 \"탈퇴\"를 입력해 주세요.": "Translated instruction retains the exact Korean confirmation token required by the account deletion handler. Tested against repeat translation.",
   "확인을 위해 \"탈퇴\"를 입력하세요": "Translated placeholder retains the exact Korean confirmation token required by the account deletion handler. Tested against repeat translation.",
-  "_성장리캡_": "Internal growth-recap download filename marker, not displayed interface text; preserve generated filenames and player names."
+  "_성장리캡_": "Internal growth-recap download filename marker, not displayed interface text; preserve generated filenames and player names.",
+  "가디언엔젤링": "Equipment diagnostic name-matching token, not a rendered label. The site uses it to normalize item names; preserve internal identifiers.",
+  "거대한공포": "Equipment diagnostic name-matching token, not a rendered label. The site uses it to normalize item names; preserve internal identifiers.",
+  "근원의속삭임": "Equipment diagnostic name-matching token, not a rendered label. The site uses it to normalize item names; preserve internal identifiers.",
+  "글러브": "Equipment diagnostic name-matching token, not a rendered label. The site uses it to normalize item names; preserve internal identifiers.",
+  "숄더": "Equipment diagnostic name-matching token, not a rendered label. The site uses it to normalize item names; preserve internal identifiers.",
+  "슈즈": "Equipment diagnostic name-matching token, not a rendered label. The site uses it to normalize item names; preserve internal identifiers.",
+  "케이프": "Equipment diagnostic name-matching token, not a rendered label. The site uses it to normalize item names; preserve internal identifiers.",
+  "퍼플": "Equipment diagnostic name-matching token, not a rendered label. The site uses it to normalize item names; preserve internal identifiers.",
+  "핑크": "Equipment diagnostic name-matching token, not a rendered label. The site uses it to normalize item names; preserve internal identifiers."
 }

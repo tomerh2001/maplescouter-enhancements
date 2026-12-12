@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-04T22:32:39.747Z",
+  "at": "2026-12-12T20:14:57.781Z",
   "routes": [
     "/sitemap",
     "/",
@@ -71,12 +71,12 @@
     "/ability",
     "/simulator/ability",
     "/simulator/soul",
-    "/dojo-data",
     "/coordination",
-    "/privacy",
-    "/agreement",
     "/culvert",
-    "/game/union-duel"
+    "/game/union-duel",
+    "/dojo-data",
+    "/privacy",
+    "/agreement"
   ],
   "hashes": {
     "webpack-b7c5b47f007d9787.js": "b64958f3a83110e999708f93557a4a6d8fe482df4e31aa66f135b12ba6d36dcc",
@@ -106,10 +106,10 @@
     "2661-5ba95378698f88e7.js": "bf41151869f330be8fdcaa29245105b2574a83e098367de6c8c22b848986faf5",
     "9461-8038430e2c1a36d7.js": "8f290c2c5610e69b1ea1bdc55ead24261f86ce041256d3a2fe4dfa060001fa50",
     "2975-ae8d0b2293dd085d.js": "2f13c436ca56f9ce5f29b5541bab2862f9f7699b6d1cddbcd55d2f972a39e264",
-    "layout-5e595e109b0997d4.js": "381fd5d397eebd9ca4946cbce158696d3406c3a0f63219eec85b1623bb145fb0",
+    "layout-105685acb63c7252.js": "8fc9cfa1f377f632b9821bd8d30a8c57240b5cd78cf12aba8cee97461fed1c40",
     "5409-037f726d3a8f6fff.js": "4a0b9f7153e96f8551c1bd00126507205d570a9821eb55fe430fd4c7538905b3",
     "2939-d21de6364c8b73bd.js": "7fea143875b2084706bcd5f50937e5d83335696f12bdc2a0b9816eae5388709c",
-    "error-748db5c22c9e1636.js": "635a8bc1a54a7f538b7e96cbfff92b053ac6dae5be193f05f94f6002d201135f",
+    "error-3fc636282b5931c2.js": "9638eb2dda8b9da9153ef342d101c6cf9faf5058de05fdf4533ae6d250be9988",
     "not-found-694f66391796bab5.js": "9c3fb728f8577ac81d9e05ab921685249f4739776ec118412b0b6272ac7d7de7",
     "page-d8234cd5fb9a03d3.js": "cbb46d9bd61794b767dac79b12c56c678db324543fc71f344f827f2bc6e3bc87",
     "polyfills-42372ed130431b0a.js": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683",
@@ -121,7 +121,7 @@
     "166-d2c90d71c008187d.js": "d7de190c29640e0d52b3ecda3e2dae6195eedbdd17c179d3f4c35588d23796b4",
     "9262-7f142533439ff2ed.js": "83cc7b95e2bee3e43853af06a143346f8bce5b17b71bedb414aba92843ee629b",
     "1926-b478599e73ee9830.js": "de090ee0922b51745ea458e402668b08c3b8cd6b4511920e29e2daa3a92b9c0f",
-    "page-335d0e13ebaba596.js": "c54f3fd6e12788e790b08c08f6edf11637c15a908f48c651a49054d96de52a36",
+    "page-b9835b0584f53342.js": "89fe1195a7a22799e959cedcc61b70f644984384f30d85446f69008a8776ad15",
     "4596-76c9592aa58b911c.js": "f4b2b988ab811b47741a49878d0bf7e6dd070f5866bb2c1bc98a94ce3b533be5",
     "6688-6c8f541cc6879139.js": "a5e0d17e3602d92b8293c9fd84888712edbecea6dd521c92329bb1d91ff89903",
     "2718-9d854bfc6f45f2fa.js": "5c14713787fddf689c764a493159d8cef77212acb9e9b0ee5b5000de519493c2",
@@ -129,35 +129,35 @@
     "1946-db5dd448e19987e7.js": "47fd024ccb0f6ad5a919d79b2f81ecbc08ea0c4f9c4086cbb438e8ec1e1fa8d6",
     "213-5a12fe1037045998.js": "c52c737ec5aa3520be7d25c70fbb4c48335b7b0ccbbe11caf298c6a1ba147960",
     "1835-621b4c2fb18d5f76.js": "93b34d71e7d8e8538449ad769ef65e59e0e597d06ca6cac3a245448776c46499",
-    "1454-38c7ba8a55743ffe.js": "03d8cf82668ec19e1dfe82a7dea49682a18188e491fdc8310c263a4020695728",
+    "1454-d1dfc67aa5756d22.js": "21e0645128dd694a77c6ee591a5410d253c45cc7d38f1e1ad08cfe45d4633a82",
     "7055-fd3395d0481a9be2.js": "efef8b1eb50e1f3ce861c50ea3903f81a8a4703b258f7994d6e3aea859fe6551",
     "7176-9a61763cad23fc7b.js": "079f41974d91930947abe3adce5f5b6066411c2b92615a2c0c51b20e4daf197f",
-    "9992-17776889079a5f70.js": "8741847053614ce351d52adf2554b47635480dce4db42f382fea6bc03aae3ab2",
-    "9554-8d2f8d536a9d5944.js": "2da32d7a13b567770ba6cabb9e169e186e0e31e75c24fee9577eed59040094f9",
-    "3678-35643e8267978119.js": "55127d56bd36dc4fe57abc2d4109a2aa3927393664969a6375c1df72791b3922",
-    "6327-ce6e3eca75e56459.js": "a0155b65e6d49c0d622722020f5d1d818bbf061970b2974f711b91e2886a8519",
-    "page-5f6d97ced10ad431.js": "13cd380317e1975a8996db5bdb9d9ebf2c3ebad24c992b45168ab5689de26c42",
+    "1346-1ee427328e954295.js": "cdff5b56cfbbb235391cad5f0113fbc47ec29350ac42616620c7705fd550c0b7",
+    "2381-ffbbf2b227e32dea.js": "88f2ea85c6c32cfaddeb1470f281c6f2ac7224ff3c1f5d7aab79f468033e7153",
+    "3678-36847d2e2891c0d5.js": "79d0b2bc178c8f82d90fac15adaa1f454eefb5a5e1c28adeb73928d3bf4159c0",
+    "6327-a469d7c223db8b74.js": "8addafb78964dd023dc2fc779d6149a90f2a9f9b37fcdce4d2133041d14f49cb",
+    "page-21e92546d9b96b63.js": "ec4de784050050462bdc5b32dbf40433a6591f4b55b514f186925484f4185885",
     "4143-aa76bc7da373e5b1.js": "ee74fe2aa6989681547034c80cb054e59e8319db2d9625b2b5476a6b64d57741",
     "4713-3dbf08743f9e7560.js": "8541d29507c36a32dc6bf8300a54b7bc492118d1cd6960711f57800bbafb9791",
-    "10-3a25d7691c7a4822.js": "be100a7c3086a63458bb9a2b2886388d8b1630db3ebe62c56f4e5aa733093691",
+    "10-db3149c8d036b67a.js": "501b3c2b6f2be7afeb8e7e5d59cf1a5cc4bc83a046324439372d3a7405283930",
     "2991-8baa4126a668d81e.js": "7bbf062671c915a3a7057f6d5861740f82ff7dfe2d79c7b1a00bf1239fbcb1ef",
-    "8520-fe2213f596aeaba2.js": "9dc2d710a777f8f96ace1944673d762f7d97befe903503bd2e074ba85f65e8c5",
+    "8520-5b3aaaf7b2adef90.js": "9ddef7fdf949a32042691fb919aae407bc55053aec596dc4357ad1a195256aa4",
     "page-6cce4989ccbd2196.js": "f3a99ac76096f6671e559421a4ea4a295c1279f7769f488c9ff2297474b8bed2",
     "2544-aaeb0093af46d819.js": "c238ea5fdfc608970d67a4645f977dc25c87617339f586ffe9b890f1a2affd7e",
     "3076-590d3da950875ca7.js": "d078576e2357f24c757d8b82654b5ebf9622990f1c121a804b456852120620a6",
-    "page-8c80e0c88d8ecfbc.js": "5415f6f454d1f625e29092283f0b4f03ff454e806aa542886236305aad558e26",
+    "page-4c23210645685400.js": "3494578846d35f11ff29f015a266feff86a2169f94b482fceb38f56fffc2de48",
     "2227-e02a8aaae99728ed.js": "2548022e18e7be20de59711641b78197061f349ed2f3cd615c90cacf531cbacd",
     "1595-17dcbe1076d00000.js": "1f21c6e9f69e4d7b4c226d79096d10ea79a33c5174cd9361a3d6389a54da2110",
     "page-26e9b604f095cc37.js": "e68461fe2fa10c6171865704f262a5dc41fc2c9c084fc46e3baf9dd1008090ba",
-    "page-f4c7a60e9cbdbab0.js": "139f0bdbb7e9304a92b09e00f4f8fd781be8425a88d598cdd2a53b49bcb77e05",
+    "page-ccc3141940fb8f64.js": "493d701138e1261560d2cc26f890f075650d3d1d0290300c26df46cf8c39ff1d",
     "page-84c0b0c759719f5d.js": "50be9ae0b54ab3865967193f43742bf39f5881fd1b3a95357e69e347a2ffd024",
     "687-201bd5cb5fb6de11.js": "502ea857397544eea2a3a57a88d03e789537664de81d3829ebf41e2f1ecc4d0e",
     "4075-5151cae39d1f77a3.js": "faff7b5c603aeede679196bcceaaab43750b54ce20789a5c3eb5d5e553aefe7a",
-    "2364-bee63cce2af0b6cb.js": "64baef8e92f982994004f65cc686a3035069d99cd47811577c84205f91e9ff85",
+    "2364-e8436bc1ad2717c2.js": "34a0742126ad4030fab5c0de0c5a77d82be00b9dbe3c31d0242e1140d766b25e",
     "page-67c206bb3494b88d.js": "af67b03f7f222a472873c931d2ee5914dfd7311ec27ad2a7eac0e376b819a55c",
     "9892-f745d826ffb411f9.js": "2c2db084eb4e1c1154a8dddf822c006049c6fd2b1241024be1071e3694546dbe",
     "7181-23988c38203b041e.js": "223b9445f5208d00c2cea3667649dc01c04eb53b38d35a94d67fa9f5123ee80c",
-    "828-b79b8c8af1b3e530.js": "8b131029a64aa488c264a8fd9c937147e31cab8d0bb54aab7450d6d99fa72fba",
+    "828-260253d308fdc894.js": "94766f13e6ba1263667b5dd5de7daca1a4773edcae0129016d86beb0ae842bc0",
     "page-73853a02ce9a1729.js": "931864f118962fc62e334c10dadbf468044bf9fd7bbe2b62ab6bd992fc269451",
     "6455-bfc6f7eda11b46b0.js": "84adac41e90ff5575f1f341de74d095000a7e00b07c4c5ee5bffcdd58a192585",
     "page-dee1efdfc6c382e6.js": "869692aed5f9e6adc1418fb25e47b6fceaab347aac1f804aee86fd31ecf58dcf",
@@ -174,7 +174,8 @@
     "4496-5452f9fd73c4a195.js": "15c9819f3f8094274796d117fd69892d95f3ef2d40124be1a6967fa6a356378e",
     "page-c29abe4e586ba386.js": "aa85dc9e50100c1ba792ab35073396a6bc531c938a8b9b3b167f6e534186bcd9",
     "7911-fafe613d99af28d1.js": "c622d39d7880b70b04238247e0a4c2522430c0d91bdf04e8bda5eccf8db94c3e",
-    "page-5779ed6307c45137.js": "d1c8ae629ba3727d1ef1e71939ab4f5c2c77f7c0abbf739157ed0ef1de0a5b18",
+    "9967-b7ccba7f964ae8bd.js": "f9e529da16874c0c47363cde3bc5535237064a5f28797df67d972365f0f39050",
+    "page-7554ecc04d709653.js": "bb1522f5ecae073e2d3615cc5294e31a31514033042e0ecb0845ce1a33495c1d",
     "3026-ea61b024afa6b51f.js": "9ab57ab1ed2e15fff8c1c8bb714639669e20b766142688ed634707d0e3458ee0",
     "857-1d61054751c78436.js": "b134b059c540218997826b50601462e54d70d87c572227e4bd1390ececdf7be9",
     "page-20c90b2cb8272b4b.js": "a01c8395c2a000d662d7db2b65c8004613d24f26834a13bd3632744e29d9167a",
@@ -203,27 +204,29 @@
     "page-61646c2dc70bd3f1.js": "3b15808787954f545d72844f4b88acf7898838854ae1867f568488b9ea0071e7",
     "7013-07965961bed131f6.js": "7bf1e1ecaebd917c6fa9a967e2aa3c4efdb2d6b361d48a390a238a6919f046a6",
     "page-d82cf89ad8e57ebd.js": "82fb48dfaba03ab3baa5343cfb1e0eb39119c40d92d819f9a09dfb8e6ce2af39",
-    "page-854f031a05f5854c.js": "af21b41a14831d4de17adbeede78e407677046c1ad61009dfb7884d98e39eaae",
+    "page-5b5a75afd592d757.js": "0c22b238e8fb35315f0d83b96c651cb1777845c206e495701cbcfc5bf31f5b60",
     "997-067dde5d9ea7724d.js": "c195ac1cbe80ebc5aacb67390e753453c5d74d872f186f8d20b7b35806f02724",
     "page-160071dc27fa663a.js": "5c56d395868a16720c2f661ff844ac80acb11b7be3674033c8601ac55e87c715",
-    "page-44e3d8b23f003dd7.js": "04fbb24396d9a4180ef986272f450399e7ae43d9528fcf85ad6799d07046b951",
-    "page-68d43a252df38cfc.js": "7b8bb7ba76fbbf3cef9ade0ebe9b1436687e7965ee1d803489557f1490e177c2",
+    "page-b55383783a8e68ff.js": "51e56ecb13429d01717791a456a9a454a3d9c690e4676b59baef15308a45926a",
+    "page-194576603358f7fb.js": "563c350c66294ba14793ee0b645f418e72d7abd0a891cee28f916de9ccfd10db",
     "6518-142878a9888c84bb.js": "d30ae4c4079b769e1336289c5f3bdc29d597b4bf3a0291eb29c7907554475976",
     "9034-8e25483803b61e07.js": "2457a51b4261068b719fb94e1b4281f31d049dc6ce4adf1d69a42e2e1e63ae88",
     "913-172380917a92a12c.js": "6eb2a348d8516d0cd07f063e8faa790a47427ab553d02a1d5405be6d0f40ec14",
-    "3319-e88c16d1207bfe0a.js": "282cb33ceee926ea3b6cb43fb6652cd3922fd55de3c8de6f05ef2ee6dbf03fc9",
-    "2763-244bb16dc72d44f9.js": "c6cdc580a2ce6c76f6935638ed0752ee30d807b2e9d09626456d9c03a467959a",
-    "page-e18d9789a12cdef9.js": "3a4877d9a2c2e7467be3df20af8e5d9f5527f567d551427deb7743484c60f099",
+    "175-ba3754b1373002b9.js": "9634ea6a83c9fc94a90f54dd94dd6805634b31ec5c801f0cb8314a732443a48e",
     "2834-c53a376616342cd3.js": "e2602cf0da6d2591e7dba6fa593a4e0f27f2bdc87a42bd113c5b55d6e8508fab",
     "4590-a3c95a3a95fd20fe.js": "3eb1a745d5ef4b1894ad66312837b39da6a83e4709f6176e377ebba1d72d4073",
-    "9434-7dbb3005998df973.js": "aca863abfafad4cdd2e37f866ae78c52abd0cf9df86095f4721e76a03fcf5e4a",
-    "page-ccdbdd8370c2dd18.js": "9edccbf01ebf0e4af6e53a9fe6b1b1b855eab92ec91134473c52c8b604bee1ef",
+    "674-3d4ea53325684891.js": "c0daadea7915314d3e0b6bb55ea42b52d0c02c59d9cbd077f26d95d45aafcb26",
+    "3319-e88c16d1207bfe0a.js": "282cb33ceee926ea3b6cb43fb6652cd3922fd55de3c8de6f05ef2ee6dbf03fc9",
+    "9559-9d010f4e8c16e81f.js": "b46938e73dd1516746c29f6f36fe3f8bb64742a1dcfb1bf93a180a36d1cb3ecd",
+    "page-59770ee149cda236.js": "5a69fefb2d476127efaeb9ae5ad94bea2d2bb7deead73ecc93267e9867cca953",
+    "9988-3603f82f549cec39.js": "11c16a95004a1cf5c1245442a61b40f833b29ce979609d58659856d5958b4fef",
+    "page-9d377277b254cc96.js": "bfe0310aab2653b4fa63e49a9e948cecc1eb88adcd2191f5824ef7ba9881bd2a",
     "5186-f87dd17bedb51d36.js": "4f2cbd199a08b80d101810da21e9d03cb01727f29b611cfc93287767bf12934d",
-    "page-f988d927d6373752.js": "291a9fac047b9cbf594af4236ca80f4edf4137ce2e8f8cbceabd1b39085b2df8",
+    "page-62ec1f0bf3bc85ab.js": "109e57e79c801f1da7dcfb1809dbe9a1b07e61639bff2548c584dfb358ebe0f8",
     "6931-56e5aeb370435cff.js": "c7bdfcbf630e0a4a71db138f411743f39eabcba899e759305f16676589058f35",
     "page-be9ef32216e95d0a.js": "c14cb2e142836962d122c6fca91c12bf17caf40efc3b7e6615293b09bc3e091d",
     "8293-72f8791e8e4ede4f.js": "8662d82df5198831e0cd1f85918e9feb981066cad69799f116590c97cf70d833",
-    "page-3dd0bafee94196d2.js": "557bf8a96023cf59b069e0e7b85b9fd6e1df5f86960ba83f17a24626b45d8f9c",
+    "page-3680e7be864ea21b.js": "95abb963be59971ed53819ef4185eb8484fcefc70b464be89d41a5a6c584074f",
     "1290-d5de6b4d4c9fa3c5.js": "dd2ef532f761063f393ed8bee0549a5291f24b9272fd0c464e0b3b8acf961223",
     "2671-9a3cf0335f78eeda.js": "45364611d89aa02007af4d66c27cebde41f517d3ad5ae6a035fef3b0a29f7db1",
     "page-e979ae00e68bd7a1.js": "8933a7f0e55b44e34563b10dc3510c85ff1be80f5d6c66f3b4e28be0c9fb0b2d",
@@ -240,15 +243,15 @@
     "6702-762de2e52556fe4b.js": "f68930bc0ed7bc50c84209d99ec49b0886f97356b0879e1a1f222df20b3fb104",
     "page-2794c16444094062.js": "265054bb621d99cd80e917c4a99b69c7d16340d8cf83c3d76ab841b500a21684",
     "5532-bde8324bf4e01fb5.js": "66d84530a3c4a010b8fd5fb301ab7d9bfdccf2ef62bd8166885e3230e9cd4906",
-    "915-db9d3e33b459b3b7.js": "9d7c6356a5e1059456032216bcd152363af24523c5be3adc96943fdcc6cd15c9",
-    "899-0ce363616146b124.js": "c04f6e35a6671a8f7119f0b4817e3d13fb30de5982c924c8f48407833d8d72c8",
-    "page-5449cb34ebf734ca.js": "1149e83d5d773657dcedee8c6e29bf59dd3d4b102dd23c4de09a0f84b8ed1ce6",
-    "page-70564784b1ce14e3.js": "3a4bd44884cedef623a7b09c675945b1c582cd283092231d32784df00dd5c4d4",
+    "8107-f2cfec7a866d7270.js": "1e05f3f9f9923b55e27b4b584e5c0f4fb922f767af57780637171c8a15f6e584",
+    "899-533593d7a553a474.js": "b3374538ace4602db430b5b050ab6d56ee8dbb56a0062c374dc2bac354048934",
+    "page-358923a634a28e0c.js": "3ada41892865a4b386b1efd31b83ba0661c61e22745471184b503b170e4007c0",
+    "page-7c5d199585db2b55.js": "f351ed1f4c6c90fbe4d898a498a4823be965534c849b190ac1955d4ac8091a4e",
     "page-f7867c2ef75fc5ff.js": "6160452e3ff67f4609de901a35c28f66585fbcc4f8ff6fa239d5402a3e46d42a",
     "2602-e163a6b255305ab1.js": "20cb57881be00da74f65f968448cd7695ec669a7c8b27f984de93aeb1b7316fc",
-    "page-962328f7beb21d15.js": "a56b6eae298846769ff0ac1d892188dd6cae9905ab44fad1a0919ad9272434a1",
+    "page-6b5a14b9f214f1d7.js": "200d8eb1d1e1f94153aa105e5d8f5baf24379c415301e87dac3599a731e5d815",
     "page-4b4bb373fbdc3c06.js": "6e3e0f1ffd6e49caf8dafbd7bd5305bffb9ecf005b79452a7333f5be8394c560",
-    "page-ba27f599ae572e63.js": "5806aa90164a5f09ce66aabe9edeef7b28797db675e9fb360ac2f2d13c7bbcf3",
+    "page-a8cf42722fc4cbcd.js": "64a1efb7fdb0ba254d5a6c901b4c78a1fda3708acd5f0272f97bf8df344577e4",
     "page-b33610ba5ac15aae.js": "0e302832e0fe4cd75209ad93ca74588ac9dbc5bddca8037bab69a2e4a252e38e",
     "page-c79a4bfeed49f009.js": "673fe4fd44553146b864df11b99867a181752cb42e49f93f9470d5b1187b67bc",
     "2571-5f84797402c4f74d.js": "5f063616062b8b138187551835b54a9ce5465898c01d0bf3ae8e17fba2808622",
@@ -261,12 +264,12 @@
     "7714-156c783adb4da350.js": "1c225d77d8a1d9e78e855ce26ffceaa1ac8e78ac290587978fcde396b274f174",
     "page-46be1fc2963a7922.js": "375f2f1cd538e440dbae4b8777af71ff69ad170d1fca6200922d556126ee2375",
     "6780-ef41562923b79fec.js": "c1bd84ebdd629f8254f1ce33bcc8d3717ccbad73d189547e4b2148ea841d05b4",
-    "1678-b7535dc49f67216f.js": "dfc63d555f7e40dbff56140d025a73b939c7fd3d8e3f09aa81c8b66ea0b510f4",
-    "page-3a8e5fa37b2e5641.js": "f318c3a17e23a6e2b5fb67c3b1cc042ca14b4516c476dad29fb142cab7ff3675",
+    "7316-9fad130c8bc24504.js": "6fa1369f933f64976d39405d4df41bc842bcad847fcaf29b7ddbaeddff0e4c19",
+    "page-a9d5429f167fe946.js": "cd7edbc55085e2515c2f12fb04a3d646b32fdf2122ce430872f44935d1f8be91",
     "6756-a1526ed849360c55.js": "f40acdb4d07da9579deec45541db4f9d758d76d4b2d44b8d959db559833f1b2a",
     "page-0aca444acaa1e93c.js": "e49400a1e51238f1aefeb1a736ddbad5af1ae7d1ea3453b443a6ead45d71ba2b",
     "page-5bf36719b730e316.js": "0f8a7048aaab79cced90a06c780a2b52f70857a63b0ddd53ca542786ee12b6c5",
-    "page-317fd6bd3825af4b.js": "6fdb6aabc93e48cb4603c10affbc955537932a92e2194c8f182a108da4dc919d",
+    "page-07aa2e217304e2f0.js": "25935c29cf5bb70fc19dc1b6377ca2cb1ea04de08f8a7b394a1eb95c8ead2739",
     "page-2c6e0ba0277c794e.js": "67db25a71506c7087e6137c5732d755499ea49a0c45439d00dc6e3c4038813ab",
     "9546-a73bfb6299d3f827.js": "4f3a34a08d0d95c9e05137bb77fca687980759fe9c486db856689480c4a794f7",
     "3732-da38d4e728a3e96c.js": "016e950e71890fde76df018624cb084461d1b3d2cc9441784c3e4e7c4e78a0b4",
@@ -277,260 +280,366 @@
   "crawlFailures": [],
   "missing": [
     {
-      "ko": "\nSTR +10%    0.6250%\nDEX +10%    0.6250%\nINT +10%    0.6250%\nLUK +10%    0.6250%\n최대 HP +10%    0.7500%\n최대 MP +10%    0.7500%\n올스탯 +7%    0.5000%\nHP 회복 아이템 및 회복 스킬 효율 +30%    0.5000%\n        ",
+      "ko": "1추 환산 (실제 ",
       "new": true,
       "routes": [
+        "/info"
+      ],
+      "files": [
+        "page-59770ee149cda236.js"
+      ],
+      "partial": null
+    },
+    {
+      "ko": "렙제 보정 (보정 전 ",
+      "new": true,
+      "routes": [
+        "/info"
+      ],
+      "files": [
+        "page-59770ee149cda236.js"
+      ],
+      "partial": null
+    },
+    {
+      "ko": "만 근처 표본 (",
+      "new": true,
+      "routes": [
+        "/info"
+      ],
+      "files": [
+        "page-59770ee149cda236.js"
+      ],
+      "partial": null
+    },
+    {
+      "ko": "만~",
+      "new": true,
+      "routes": [
+        "/info"
+      ],
+      "files": [
+        "page-59770ee149cda236.js"
+      ],
+      "partial": null
+    },
+    {
+      "ko": "성 → ",
+      "new": true,
+      "routes": [
+        "/starforce"
+      ],
+      "files": [
+        "page-4c23210645685400.js"
+      ],
+      "partial": null
+    },
+    {
+      "ko": "성 달성 확률 ",
+      "new": true,
+      "routes": [
+        "/starforce"
+      ],
+      "files": [
+        "page-4c23210645685400.js"
+      ],
+      "partial": null
+    },
+    {
+      "ko": "예산 내 ",
+      "new": true,
+      "routes": [
+        "/starforce"
+      ],
+      "files": [
+        "page-4c23210645685400.js"
+      ],
+      "partial": null
+    },
+    {
+      "ko": "위 ",
+      "new": true,
+      "routes": [
+        "/info"
+      ],
+      "files": [
+        "page-59770ee149cda236.js"
+      ],
+      "partial": null
+    },
+    {
+      "ko": "위 · ",
+      "new": true,
+      "routes": [
+        "/info"
+      ],
+      "files": [
+        "page-59770ee149cda236.js"
+      ],
+      "partial": null
+    },
+    {
+      "ko": "추",
+      "new": true,
+      "routes": [
+        "/info"
+      ],
+      "files": [
+        "page-59770ee149cda236.js"
+      ],
+      "partial": null
+    },
+    {
+      "ko": "\nSTR +10%    0.6250%\nDEX +10%    0.6250%\nINT +10%    0.6250%\nLUK +10%    0.6250%\n최대 HP +10%    0.7500%\n최대 MP +10%    0.7500%\n올스탯 +7%    0.5000%\nHP 회복 아이템 및 회복 스킬 효율 +30%    0.5000%\n        ",
+      "new": false,
+      "routes": [
+        "/cube-fire",
         "/simulator/cube",
         "/simulator/cube-additional"
       ],
       "files": [
-        "915-db9d3e33b459b3b7.js"
+        "9967-b7ccba7f964ae8bd.js"
       ],
       "partial": "\nSTR +10%    0.6250%\nDEX +10%    0.6250%\nINT +10%    0.6250%\nLUK +10%    0.6250%\nMax HP +10%    0.7500%\nMax MP +10%    0.7500%\nAll Stats +7%    0.5000%\nHP 회복 아이템 및 회복 스킬 효율 +30%    0.5000%\n        "
     },
     {
       "ko": "\nSTR +10%    10%\nDEX +10%    10%\nINT +10%    10%\nLUK +10%    10%\n최대 HP +10%    12%\n최대 MP +10%    12%\n올스탯 +7%    8.0000009537%\nHP 회복 아이템 및 회복 스킬 효율 +30%    8.0000009537%\n        ",
-      "new": true,
+      "new": false,
       "routes": [
+        "/cube-fire",
         "/simulator/cube",
         "/simulator/cube-additional"
       ],
       "files": [
-        "915-db9d3e33b459b3b7.js"
+        "9967-b7ccba7f964ae8bd.js"
       ],
       "partial": "\nSTR +10%    10%\nDEX +10%    10%\nINT +10%    10%\nLUK +10%    10%\nMax HP +10%    12%\nMax MP +10%    12%\nAll Stats +7%    8.0000009537%\nHP 회복 아이템 및 회복 스킬 효율 +30%    8.0000009537%\n        "
     },
     {
       "ko": "\nSTR +10%    11.8750%\nDEX +10%    11.8750%\nINT +10%    11.8750%\nLUK +10%    11.8750%\n최대 HP +10%    14.2500%\n최대 MP +10%    14.2500%\n올스탯 +7%    9.5000%\nHP 회복 아이템 및 회복 스킬 효율 +30%    9.5000%\n        ",
-      "new": true,
+      "new": false,
       "routes": [
+        "/cube-fire",
         "/simulator/cube",
         "/simulator/cube-additional"
       ],
       "files": [
-        "915-db9d3e33b459b3b7.js"
+        "9967-b7ccba7f964ae8bd.js"
       ],
       "partial": "\nSTR +10%    11.8750%\nDEX +10%    11.8750%\nINT +10%    11.8750%\nLUK +10%    11.8750%\nMax HP +10%    14.2500%\nMax MP +10%    14.2500%\nAll Stats +7%    9.5000%\nHP 회복 아이템 및 회복 스킬 효율 +30%    9.5000%\n        "
     },
     {
       "ko": "\nSTR +10%    12.5000%\nDEX +10%    12.5000%\nINT +10%    12.5000%\nLUK +10%    12.5000%\n최대 HP +10%    15.0000009537%\n최대 MP +10%    15.0000009537%\n올스탯 +7%    10%\nHP 회복 아이템 및 회복 스킬 효율 +30%    10%\n      ",
-      "new": true,
+      "new": false,
       "routes": [
+        "/cube-fire",
         "/simulator/cube",
         "/simulator/cube-additional"
       ],
       "files": [
-        "915-db9d3e33b459b3b7.js"
+        "9967-b7ccba7f964ae8bd.js"
       ],
       "partial": "\nSTR +10%    12.5000%\nDEX +10%    12.5000%\nINT +10%    12.5000%\nLUK +10%    12.5000%\nMax HP +10%    15.0000009537%\nMax MP +10%    15.0000009537%\nAll Stats +7%    10%\nHP 회복 아이템 및 회복 스킬 효율 +30%    10%\n      "
     },
     {
       "ko": "\nSTR +10%    2.5000%\nDEX +10%    2.5000%\nINT +10%    2.5000%\nLUK +10%    2.5000%\n최대 HP +10%    3%\n최대 MP +10%    3%\n올스탯 +7%    2.0000002384%\nHP 회복 아이템 및 회복 스킬 효율 +30%    2.0000002384%\n        ",
-      "new": true,
+      "new": false,
       "routes": [
+        "/cube-fire",
         "/simulator/cube",
         "/simulator/cube-additional"
       ],
       "files": [
-        "915-db9d3e33b459b3b7.js"
+        "9967-b7ccba7f964ae8bd.js"
       ],
       "partial": "\nSTR +10%    2.5000%\nDEX +10%    2.5000%\nINT +10%    2.5000%\nLUK +10%    2.5000%\nMax HP +10%    3%\nMax MP +10%    3%\nAll Stats +7%    2.0000002384%\nHP 회복 아이템 및 회복 스킬 효율 +30%    2.0000002384%\n        "
     },
     {
       "ko": "\nSTR +13%    0.5128%\nDEX +13%    0.5128%\nINT +13%    0.5128%\nLUK +13%    0.5128%\n최대 HP +13%    0.5128%\n최대 MP +13%    0.5128%\n올스탯 +10%    0.3846%\n모든 스킬의 MP 소모 -17%    0.3846%\n모든 스킬의 MP 소모 -35%    0.3846%\n메소 획득량 +20%    0.3846%\n아이템 드롭률 +20%    0.3846%\n        ",
-      "new": true,
+      "new": false,
       "routes": [
+        "/cube-fire",
         "/simulator/cube",
         "/simulator/cube-additional"
       ],
       "files": [
-        "915-db9d3e33b459b3b7.js"
+        "9967-b7ccba7f964ae8bd.js"
       ],
       "partial": "\nSTR +13%    0.5128%\nDEX +13%    0.5128%\nINT +13%    0.5128%\nLUK +13%    0.5128%\nMax HP +13%    0.5128%\nMax MP +13%    0.5128%\nAll Stats +10%    0.3846%\n모든 스킬의 MP Cost -17%    0.3846%\n모든 스킬의 MP Cost -35%    0.3846%\nMeso Obtained +20%    0.3846%\nItem Drop Rate +20%    0.3846%\n        "
     },
     {
       "ko": "\nSTR +13%    10.2564%\nDEX +13%    10.2564%\nINT +13%    10.2564%\nLUK +13%    10.2564%\n최대 HP +13%    10.2564%\n최대 MP +13%    10.2564%\n올스탯 +10%    7.6923%\n모든 스킬의 MP 소모 -17%    7.6923%\n모든 스킬의 MP 소모 -35%    7.6923%\n메소 획득량 +20%    7.6923%\n아이템 드롭률 +20%    7.6923%\n      ",
-      "new": true,
+      "new": false,
       "routes": [
+        "/cube-fire",
         "/simulator/cube",
         "/simulator/cube-additional"
       ],
       "files": [
-        "915-db9d3e33b459b3b7.js"
+        "9967-b7ccba7f964ae8bd.js"
       ],
       "partial": "\nSTR +13%    10.2564%\nDEX +13%    10.2564%\nINT +13%    10.2564%\nLUK +13%    10.2564%\nMax HP +13%    10.2564%\nMax MP +13%    10.2564%\nAll Stats +10%    7.6923%\n모든 스킬의 MP Cost -17%    7.6923%\n모든 스킬의 MP Cost -35%    7.6923%\nMeso Obtained +20%    7.6923%\nItem Drop Rate +20%    7.6923%\n      "
     },
     {
       "ko": "\nSTR +13%    2.05128%\nDEX +13%    2.05128%\nINT +13%    2.05128%\nLUK +13%    2.05128%\n최대 HP +13%    2.05128%\n최대 MP +13%    2.05128%\n올스탯 +10%    1.5385%\n모든 스킬의 MP 소모 -17%    1.5385%\n모든 스킬의 MP 소모 -35%    1.5385%\n메소 획득량 +20%    1.5385%\n아이템 드롭률 +20%    1.5385%\n        ",
-      "new": true,
+      "new": false,
       "routes": [
+        "/cube-fire",
         "/simulator/cube",
         "/simulator/cube-additional"
       ],
       "files": [
-        "915-db9d3e33b459b3b7.js"
+        "9967-b7ccba7f964ae8bd.js"
       ],
       "partial": "\nSTR +13%    2.05128%\nDEX +13%    2.05128%\nINT +13%    2.05128%\nLUK +13%    2.05128%\nMax HP +13%    2.05128%\nMax MP +13%    2.05128%\nAll Stats +10%    1.5385%\n모든 스킬의 MP Cost -17%    1.5385%\n모든 스킬의 MP Cost -35%    1.5385%\nMeso Obtained +20%    1.5385%\nItem Drop Rate +20%    1.5385%\n        "
     },
     {
       "ko": " · 유료 ",
-      "new": true,
+      "new": false,
       "routes": [
         "/info"
       ],
       "files": [
-        "page-e18d9789a12cdef9.js"
+        "page-59770ee149cda236.js"
       ],
       "partial": null
     },
     {
       "ko": " (7초 기록 ",
-      "new": true,
+      "new": false,
       "routes": [
         "/result",
         "/manual/result",
         "/info"
       ],
       "files": [
-        "3678-35643e8267978119.js"
+        "3678-36847d2e2891c0d5.js"
       ],
       "partial": null
     },
     {
       "ko": " (통합 배율)",
-      "new": true,
+      "new": false,
       "routes": [
         "/result",
         "/manual/result",
         "/info"
       ],
       "files": [
-        "3678-35643e8267978119.js"
+        "3678-36847d2e2891c0d5.js"
       ],
       "partial": null
     },
     {
       "ko": " + 유료 ",
-      "new": true,
+      "new": false,
       "routes": [
         "/info"
       ],
       "files": [
-        "page-e18d9789a12cdef9.js"
+        "page-59770ee149cda236.js"
       ],
       "partial": null
     },
     {
       "ko": " 대비 보총뎀",
-      "new": true,
+      "new": false,
       "routes": [
         "/cube-fire"
       ],
       "files": [
-        "page-5779ed6307c45137.js"
-      ],
-      "partial": null
-    },
-    {
-      "ko": "9레벨당 ",
-      "new": true,
-      "routes": [
-        "/cube-fire"
-      ],
-      "files": [
-        "page-5779ed6307c45137.js",
-        "page-5779ed6307c45137.js"
+        "page-7554ecc04d709653.js"
       ],
       "partial": null
     },
     {
       "ko": "건)",
-      "new": true,
+      "new": false,
       "routes": [
         "/result",
         "/manual/result",
         "/info"
       ],
       "files": [
-        "3678-35643e8267978119.js"
+        "3678-36847d2e2891c0d5.js"
       ],
       "partial": null
     },
     {
       "ko": "게재 일수는 1~",
-      "new": true,
+      "new": false,
       "routes": [
         "/info"
       ],
       "files": [
-        "page-e18d9789a12cdef9.js"
+        "page-59770ee149cda236.js"
       ],
       "partial": null
     },
     {
       "ko": "기 · 신뢰 기록 ",
-      "new": true,
+      "new": false,
       "routes": [
         "/result",
         "/manual/result",
         "/info"
       ],
       "files": [
-        "3678-35643e8267978119.js"
+        "3678-36847d2e2891c0d5.js"
       ],
       "partial": null
     },
     {
       "ko": "드",
-      "new": true,
+      "new": false,
       "routes": [
         "/info",
         "/item-ranking"
       ],
       "files": [
-        "2763-244bb16dc72d44f9.js",
-        "page-e18d9789a12cdef9.js"
+        "9559-9d010f4e8c16e81f.js",
+        "page-59770ee149cda236.js"
       ],
       "partial": null
     },
     {
       "ko": "렙9당 ",
-      "new": true,
+      "new": false,
       "routes": [
         "/cube-fire"
       ],
       "files": [
-        "page-5779ed6307c45137.js"
+        "page-7554ecc04d709653.js"
       ],
       "partial": null
     },
     {
       "ko": "메",
-      "new": true,
+      "new": false,
       "routes": [
         "/info",
         "/item-ranking"
       ],
       "files": [
-        "2763-244bb16dc72d44f9.js",
-        "page-e18d9789a12cdef9.js"
+        "9559-9d010f4e8c16e81f.js",
+        "page-59770ee149cda236.js"
       ],
       "partial": null
     },
     {
       "ko": "메소 이하이면 메소 재설정보다 이득",
-      "new": true,
+      "new": false,
       "routes": [
         "/cube-fire"
       ],
       "files": [
-        "page-5779ed6307c45137.js"
+        "page-7554ecc04d709653.js"
       ],
       "partial": null
     },
     {
       "ko": "메이플 공식 연무장 컨텐츠 N기 데이터를 기반으로 합니다.",
-      "new": true,
+      "new": false,
       "routes": [
         "/battle-ranking"
       ],
@@ -541,181 +650,181 @@
     },
     {
       "ko": "목표 달성 시 평균 · ",
-      "new": true,
+      "new": false,
       "routes": [
         "/cube-fire"
       ],
       "files": [
-        "page-5779ed6307c45137.js"
+        "page-7554ecc04d709653.js"
       ],
       "partial": null
     },
     {
       "ko": "심환불 1개 ",
-      "new": true,
+      "new": false,
       "routes": [
         "/cube-fire"
       ],
       "files": [
-        "page-5779ed6307c45137.js"
+        "page-7554ecc04d709653.js"
       ],
       "partial": "Abyss Flame 1개 "
     },
     {
       "ko": "에",
-      "new": true,
+      "new": false,
       "routes": [
         "/info",
         "/mypage"
       ],
       "files": [
-        "page-e18d9789a12cdef9.js",
+        "page-59770ee149cda236.js",
         "page-e979ae00e68bd7a1.js"
       ],
       "partial": null
     },
     {
       "ko": "영리 · 무료 미적용 · ",
-      "new": true,
+      "new": false,
       "routes": [
         "/info"
       ],
       "files": [
-        "page-e18d9789a12cdef9.js"
+        "page-59770ee149cda236.js"
       ],
       "partial": "Commercial · 무료 미적용 · "
     },
     {
       "ko": "원",
-      "new": true,
+      "new": false,
       "routes": [
         "/info"
       ],
       "files": [
-        "page-e18d9789a12cdef9.js",
-        "page-e18d9789a12cdef9.js"
+        "page-59770ee149cda236.js",
+        "page-59770ee149cda236.js"
       ],
       "partial": null
     },
     {
       "ko": "을",
-      "new": true,
+      "new": false,
       "routes": [
         "/info",
         "/mypage"
       ],
       "files": [
-        "page-e18d9789a12cdef9.js",
+        "page-59770ee149cda236.js",
         "page-e979ae00e68bd7a1.js"
       ],
       "partial": null
     },
     {
       "ko": "을 벌 수 있습니다.",
-      "new": true,
+      "new": false,
       "routes": [
         "/info",
         "/mypage"
       ],
       "files": [
-        "page-e18d9789a12cdef9.js",
+        "page-59770ee149cda236.js",
         "page-e979ae00e68bd7a1.js"
       ],
       "partial": null
     },
     {
       "ko": "을 추가로 얻을 수도 있습니다.",
-      "new": true,
+      "new": false,
       "routes": [
         "/info",
         "/mypage"
       ],
       "files": [
-        "page-e18d9789a12cdef9.js",
+        "page-59770ee149cda236.js",
         "page-e979ae00e68bd7a1.js"
       ],
       "partial": null
     },
     {
       "ko": "일 × ",
-      "new": true,
+      "new": false,
       "routes": [
         "/info"
       ],
       "files": [
-        "page-e18d9789a12cdef9.js",
-        "page-e18d9789a12cdef9.js"
+        "page-59770ee149cda236.js",
+        "page-59770ee149cda236.js"
       ],
       "partial": null
     },
     {
       "ko": "일 남음",
-      "new": true,
+      "new": false,
       "routes": [
         "/info"
       ],
       "files": [
-        "page-e18d9789a12cdef9.js"
+        "page-59770ee149cda236.js"
       ],
       "partial": null
     },
     {
       "ko": "일로 입력해 주세요.",
-      "new": true,
+      "new": false,
       "routes": [
         "/info"
       ],
       "files": [
-        "page-e18d9789a12cdef9.js"
+        "page-59770ee149cda236.js"
       ],
       "partial": null
     },
     {
       "ko": "전광판 신청 · 이번 달 무료 ",
-      "new": true,
+      "new": false,
       "routes": [
         "/info"
       ],
       "files": [
-        "page-e18d9789a12cdef9.js"
+        "page-59770ee149cda236.js"
       ],
       "partial": "전광판 신청 · Free Days This Month "
     },
     {
       "ko": "초 미만",
-      "new": true,
+      "new": false,
       "routes": [
         "/result",
         "/manual/result",
         "/info"
       ],
       "files": [
-        "3678-35643e8267978119.js"
+        "3678-36847d2e2891c0d5.js"
       ],
       "partial": null
     },
     {
       "ko": "초↑ 전용",
-      "new": true,
+      "new": false,
       "routes": [
         "/result",
         "/manual/result",
         "/info"
       ],
       "files": [
-        "3678-35643e8267978119.js"
+        "3678-36847d2e2891c0d5.js"
       ],
       "partial": "s↑ 전용"
     },
     {
       "ko": "추가로 얻을 수도 있습니다.",
-      "new": true,
+      "new": false,
       "routes": [
         "/info",
         "/mypage"
       ],
       "files": [
-        "page-e18d9789a12cdef9.js",
+        "page-59770ee149cda236.js",
         "page-e979ae00e68bd7a1.js"
       ],
       "partial": null
@@ -723,8 +832,116 @@
   ],
   "reviewedExceptions": [
     {
-      "ko": " — 리렌더로 언마운트된 것으로 보임",
+      "ko": "가디언엔젤링",
       "new": true,
+      "routes": [
+        "/info"
+      ],
+      "files": [
+        "page-59770ee149cda236.js"
+      ],
+      "partial": null,
+      "reason": "Equipment diagnostic name-matching token, not a rendered label. The site uses it to normalize item names; preserve internal identifiers."
+    },
+    {
+      "ko": "거대한공포",
+      "new": true,
+      "routes": [
+        "/info"
+      ],
+      "files": [
+        "page-59770ee149cda236.js"
+      ],
+      "partial": null,
+      "reason": "Equipment diagnostic name-matching token, not a rendered label. The site uses it to normalize item names; preserve internal identifiers."
+    },
+    {
+      "ko": "근원의속삭임",
+      "new": true,
+      "routes": [
+        "/info"
+      ],
+      "files": [
+        "page-59770ee149cda236.js"
+      ],
+      "partial": null,
+      "reason": "Equipment diagnostic name-matching token, not a rendered label. The site uses it to normalize item names; preserve internal identifiers."
+    },
+    {
+      "ko": "글러브",
+      "new": true,
+      "routes": [
+        "/info"
+      ],
+      "files": [
+        "page-59770ee149cda236.js"
+      ],
+      "partial": null,
+      "reason": "Equipment diagnostic name-matching token, not a rendered label. The site uses it to normalize item names; preserve internal identifiers."
+    },
+    {
+      "ko": "숄더",
+      "new": true,
+      "routes": [
+        "/info"
+      ],
+      "files": [
+        "page-59770ee149cda236.js"
+      ],
+      "partial": null,
+      "reason": "Equipment diagnostic name-matching token, not a rendered label. The site uses it to normalize item names; preserve internal identifiers."
+    },
+    {
+      "ko": "슈즈",
+      "new": true,
+      "routes": [
+        "/info"
+      ],
+      "files": [
+        "page-59770ee149cda236.js"
+      ],
+      "partial": null,
+      "reason": "Equipment diagnostic name-matching token, not a rendered label. The site uses it to normalize item names; preserve internal identifiers."
+    },
+    {
+      "ko": "케이프",
+      "new": true,
+      "routes": [
+        "/info"
+      ],
+      "files": [
+        "page-59770ee149cda236.js"
+      ],
+      "partial": null,
+      "reason": "Equipment diagnostic name-matching token, not a rendered label. The site uses it to normalize item names; preserve internal identifiers."
+    },
+    {
+      "ko": "퍼플",
+      "new": true,
+      "routes": [
+        "/info"
+      ],
+      "files": [
+        "page-59770ee149cda236.js"
+      ],
+      "partial": null,
+      "reason": "Equipment diagnostic name-matching token, not a rendered label. The site uses it to normalize item names; preserve internal identifiers."
+    },
+    {
+      "ko": "핑크",
+      "new": true,
+      "routes": [
+        "/info"
+      ],
+      "files": [
+        "page-59770ee149cda236.js"
+      ],
+      "partial": null,
+      "reason": "Equipment diagnostic name-matching token, not a rendered label. The site uses it to normalize item names; preserve internal identifiers."
+    },
+    {
+      "ko": " — 리렌더로 언마운트된 것으로 보임",
+      "new": false,
       "routes": [
         "/sitemap",
         "/",
@@ -796,22 +1013,22 @@
         "/ability",
         "/simulator/ability",
         "/simulator/soul",
-        "/dojo-data",
         "/coordination",
-        "/privacy",
-        "/agreement",
         "/culvert",
-        "/game/union-duel"
+        "/game/union-duel",
+        "/dojo-data",
+        "/privacy",
+        "/agreement"
       ],
       "files": [
-        "layout-5e595e109b0997d4.js"
+        "layout-105685acb63c7252.js"
       ],
       "partial": null,
       "reason": "Site diagnostic log, not interface text."
     },
     {
       "ko": " — 이동 대상 없음(키보드 닫힘 계열)",
-      "new": true,
+      "new": false,
       "routes": [
         "/sitemap",
         "/",
@@ -883,34 +1100,34 @@
         "/ability",
         "/simulator/ability",
         "/simulator/soul",
-        "/dojo-data",
         "/coordination",
-        "/privacy",
-        "/agreement",
         "/culvert",
-        "/game/union-duel"
+        "/game/union-duel",
+        "/dojo-data",
+        "/privacy",
+        "/agreement"
       ],
       "files": [
-        "layout-5e595e109b0997d4.js"
+        "layout-105685acb63c7252.js"
       ],
       "partial": null,
       "reason": "Site diagnostic log, not interface text."
     },
     {
       "ko": "_성장리캡_",
-      "new": true,
+      "new": false,
       "routes": [
         "/info"
       ],
       "files": [
-        "page-e18d9789a12cdef9.js"
+        "page-59770ee149cda236.js"
       ],
       "partial": null,
       "reason": "Internal growth-recap download filename marker, not displayed interface text; preserve generated filenames and player names."
     },
     {
       "ko": "[GetBossData] 라인업에 없는 보스: ",
-      "new": true,
+      "new": false,
       "routes": [
         "/result",
         "/boss-data",
@@ -920,9 +1137,9 @@
         "/union-champion"
       ],
       "files": [
-        "9554-8d2f8d536a9d5944.js",
+        "2381-ffbbf2b227e32dea.js",
         "page-26e9b604f095cc37.js",
-        "page-ba27f599ae572e63.js",
+        "page-a8cf42722fc4cbcd.js",
         "page-2d26632290a19d5c.js"
       ],
       "partial": null,
@@ -930,7 +1147,7 @@
     },
     {
       "ko": "/info?name=진석",
-      "new": true,
+      "new": false,
       "routes": [
         "/octopus"
       ],
@@ -942,7 +1159,7 @@
     },
     {
       "ko": "iframe 이 포커스를 가져감",
-      "new": true,
+      "new": false,
       "routes": [
         "/sitemap",
         "/",
@@ -1014,22 +1231,22 @@
         "/ability",
         "/simulator/ability",
         "/simulator/soul",
-        "/dojo-data",
         "/coordination",
-        "/privacy",
-        "/agreement",
         "/culvert",
-        "/game/union-duel"
+        "/game/union-duel",
+        "/dojo-data",
+        "/privacy",
+        "/agreement"
       ],
       "files": [
-        "layout-5e595e109b0997d4.js"
+        "layout-105685acb63c7252.js"
       ],
       "partial": null,
       "reason": "Site diagnostic log, not interface text."
     },
     {
       "ko": "경 ",
-      "new": true,
+      "new": false,
       "routes": [
         "/result",
         "/starforce",
@@ -1065,14 +1282,14 @@
         "/simulator/soul"
       ],
       "files": [
-        "1454-38c7ba8a55743ffe.js",
+        "1454-d1dfc67aa5756d22.js",
         "page-26e9b604f095cc37.js",
         "page-dee1efdfc6c382e6.js",
         "783-450df402679e5ba2.js",
-        "page-5779ed6307c45137.js",
+        "page-7554ecc04d709653.js",
         "5782-12449b7de5eecb4e.js",
         "page-be9ef32216e95d0a.js",
-        "page-3dd0bafee94196d2.js",
+        "page-3680e7be864ea21b.js",
         "page-f6b5db5ece3ce385.js",
         "page-2d26632290a19d5c.js",
         "page-dc038397a63f37fb.js",
@@ -1083,7 +1300,7 @@
     },
     {
       "ko": "광고 iframe 이 포커스를 가져감",
-      "new": true,
+      "new": false,
       "routes": [
         "/sitemap",
         "/",
@@ -1155,22 +1372,22 @@
         "/ability",
         "/simulator/ability",
         "/simulator/soul",
-        "/dojo-data",
         "/coordination",
-        "/privacy",
-        "/agreement",
         "/culvert",
-        "/game/union-duel"
+        "/game/union-duel",
+        "/dojo-data",
+        "/privacy",
+        "/agreement"
       ],
       "files": [
-        "layout-5e595e109b0997d4.js"
+        "layout-105685acb63c7252.js"
       ],
       "partial": null,
       "reason": "Site diagnostic log, not interface text."
     },
     {
       "ko": "광고 추정",
-      "new": true,
+      "new": false,
       "routes": [
         "/sitemap",
         "/",
@@ -1242,23 +1459,23 @@
         "/ability",
         "/simulator/ability",
         "/simulator/soul",
-        "/dojo-data",
         "/coordination",
-        "/privacy",
-        "/agreement",
         "/culvert",
-        "/game/union-duel"
+        "/game/union-duel",
+        "/dojo-data",
+        "/privacy",
+        "/agreement"
       ],
       "files": [
-        "layout-5e595e109b0997d4.js",
-        "layout-5e595e109b0997d4.js"
+        "layout-105685acb63c7252.js",
+        "layout-105685acb63c7252.js"
       ],
       "partial": null,
       "reason": "Site diagnostic log, not interface text."
     },
     {
       "ko": "다른 요소로 포커스 이동",
-      "new": true,
+      "new": false,
       "routes": [
         "/sitemap",
         "/",
@@ -1330,22 +1547,22 @@
         "/ability",
         "/simulator/ability",
         "/simulator/soul",
-        "/dojo-data",
         "/coordination",
-        "/privacy",
-        "/agreement",
         "/culvert",
-        "/game/union-duel"
+        "/game/union-duel",
+        "/dojo-data",
+        "/privacy",
+        "/agreement"
       ],
       "files": [
-        "layout-5e595e109b0997d4.js"
+        "layout-105685acb63c7252.js"
       ],
       "partial": null,
       "reason": "Site diagnostic log, not interface text."
     },
     {
       "ko": "열린 레이어 ",
-      "new": true,
+      "new": false,
       "routes": [
         "/sitemap",
         "/",
@@ -1417,22 +1634,22 @@
         "/ability",
         "/simulator/ability",
         "/simulator/soul",
-        "/dojo-data",
         "/coordination",
-        "/privacy",
-        "/agreement",
         "/culvert",
-        "/game/union-duel"
+        "/game/union-duel",
+        "/dojo-data",
+        "/privacy",
+        "/agreement"
       ],
       "files": [
-        "layout-5e595e109b0997d4.js"
+        "layout-105685acb63c7252.js"
       ],
       "partial": null,
       "reason": "Site diagnostic log, not interface text."
     },
     {
       "ko": "열린 레이어 없음",
-      "new": true,
+      "new": false,
       "routes": [
         "/sitemap",
         "/",
@@ -1504,22 +1721,22 @@
         "/ability",
         "/simulator/ability",
         "/simulator/soul",
-        "/dojo-data",
         "/coordination",
-        "/privacy",
-        "/agreement",
         "/culvert",
-        "/game/union-duel"
+        "/game/union-duel",
+        "/dojo-data",
+        "/privacy",
+        "/agreement"
       ],
       "files": [
-        "layout-5e595e109b0997d4.js"
+        "layout-105685acb63c7252.js"
       ],
       "partial": null,
       "reason": "Site diagnostic log, not interface text."
     },
     {
       "ko": "영상 도용 방지를 위하여 영상 제목 또는 설명 란에 \"환산타임어택\" 기재해야 등록가능",
-      "new": true,
+      "new": false,
       "routes": [
         "/timeattack"
       ],
@@ -1531,7 +1748,7 @@
     },
     {
       "ko": "예띰",
-      "new": true,
+      "new": false,
       "routes": [
         "/profile-motion"
       ],
@@ -1543,7 +1760,7 @@
     },
     {
       "ko": "입력칸 포커스 ",
-      "new": true,
+      "new": false,
       "routes": [
         "/sitemap",
         "/",
@@ -1615,22 +1832,22 @@
         "/ability",
         "/simulator/ability",
         "/simulator/soul",
-        "/dojo-data",
         "/coordination",
-        "/privacy",
-        "/agreement",
         "/culvert",
-        "/game/union-duel"
+        "/game/union-duel",
+        "/dojo-data",
+        "/privacy",
+        "/agreement"
       ],
       "files": [
-        "layout-5e595e109b0997d4.js"
+        "layout-105685acb63c7252.js"
       ],
       "partial": null,
       "reason": "Site diagnostic log, not interface text."
     },
     {
       "ko": "입력칸이 DOM 에서 사라짐",
-      "new": true,
+      "new": false,
       "routes": [
         "/sitemap",
         "/",
@@ -1702,29 +1919,29 @@
         "/ability",
         "/simulator/ability",
         "/simulator/soul",
-        "/dojo-data",
         "/coordination",
-        "/privacy",
-        "/agreement",
         "/culvert",
-        "/game/union-duel"
+        "/game/union-duel",
+        "/dojo-data",
+        "/privacy",
+        "/agreement"
       ],
       "files": [
-        "layout-5e595e109b0997d4.js"
+        "layout-105685acb63c7252.js"
       ],
       "partial": null,
       "reason": "Site diagnostic log, not interface text."
     },
     {
       "ko": "제 ",
-      "new": true,
+      "new": false,
       "routes": [
         "/simulator/cube",
         "/simulator/cube-additional",
         "/simulator/fire"
       ],
       "files": [
-        "899-0ce363616146b124.js",
+        "899-533593d7a553a474.js",
         "page-f7867c2ef75fc5ff.js"
       ],
       "partial": null,
@@ -1732,32 +1949,32 @@
     },
     {
       "ko": "천",
-      "new": true,
+      "new": false,
       "routes": [
         "/result",
         "/manual/result"
       ],
       "files": [
-        "6327-ce6e3eca75e56459.js"
+        "6327-a469d7c223db8b74.js"
       ],
       "partial": null,
       "reason": "Korean-only numeric suffix in the ranking delta formatter. Its English branch uses toLocaleString('en-US'); do not globally replace a single syllable."
     },
     {
       "ko": "천만",
-      "new": true,
+      "new": false,
       "routes": [
         "/game/spec-quiz"
       ],
       "files": [
-        "page-3a8e5fa37b2e5641.js"
+        "page-a9d5429f167fe946.js"
       ],
       "partial": null,
       "reason": "Fragment translated only in its complete numeric, stat, or equipment-level expression; covered by runtime tests."
     },
     {
       "ko": "초 뒤 리로드 — PTR 의심",
-      "new": true,
+      "new": false,
       "routes": [
         "/sitemap",
         "/",
@@ -1829,22 +2046,22 @@
         "/ability",
         "/simulator/ability",
         "/simulator/soul",
-        "/dojo-data",
         "/coordination",
-        "/privacy",
-        "/agreement",
         "/culvert",
-        "/game/union-duel"
+        "/game/union-duel",
+        "/dojo-data",
+        "/privacy",
+        "/agreement"
       ],
       "files": [
-        "layout-5e595e109b0997d4.js"
+        "layout-105685acb63c7252.js"
       ],
       "partial": null,
       "reason": "Site diagnostic log, not interface text."
     },
     {
       "ko": "탭이 백그라운드로",
-      "new": true,
+      "new": false,
       "routes": [
         "/sitemap",
         "/",
@@ -1916,22 +2133,22 @@
         "/ability",
         "/simulator/ability",
         "/simulator/soul",
-        "/dojo-data",
         "/coordination",
-        "/privacy",
-        "/agreement",
         "/culvert",
-        "/game/union-duel"
+        "/game/union-duel",
+        "/dojo-data",
+        "/privacy",
+        "/agreement"
       ],
       "files": [
-        "layout-5e595e109b0997d4.js"
+        "layout-105685acb63c7252.js"
       ],
       "partial": null,
       "reason": "Site diagnostic log, not interface text."
     },
     {
       "ko": "페이지 리로드",
-      "new": true,
+      "new": false,
       "routes": [
         "/sitemap",
         "/",
@@ -2003,22 +2220,22 @@
         "/ability",
         "/simulator/ability",
         "/simulator/soul",
-        "/dojo-data",
         "/coordination",
-        "/privacy",
-        "/agreement",
         "/culvert",
-        "/game/union-duel"
+        "/game/union-duel",
+        "/dojo-data",
+        "/privacy",
+        "/agreement"
       ],
       "files": [
-        "layout-5e595e109b0997d4.js"
+        "layout-105685acb63c7252.js"
       ],
       "partial": null,
       "reason": "Site diagnostic log, not interface text."
     },
     {
       "ko": "포커스 이탈: ",
-      "new": true,
+      "new": false,
       "routes": [
         "/sitemap",
         "/",
@@ -2090,22 +2307,22 @@
         "/ability",
         "/simulator/ability",
         "/simulator/soul",
-        "/dojo-data",
         "/coordination",
-        "/privacy",
-        "/agreement",
         "/culvert",
-        "/game/union-duel"
+        "/game/union-duel",
+        "/dojo-data",
+        "/privacy",
+        "/agreement"
       ],
       "files": [
-        "layout-5e595e109b0997d4.js"
+        "layout-105685acb63c7252.js"
       ],
       "partial": null,
       "reason": "Site diagnostic log, not interface text."
     },
     {
       "ko": "포커스만 풀림",
-      "new": true,
+      "new": false,
       "routes": [
         "/sitemap",
         "/",
@@ -2177,22 +2394,22 @@
         "/ability",
         "/simulator/ability",
         "/simulator/soul",
-        "/dojo-data",
         "/coordination",
-        "/privacy",
-        "/agreement",
         "/culvert",
-        "/game/union-duel"
+        "/game/union-duel",
+        "/dojo-data",
+        "/privacy",
+        "/agreement"
       ],
       "files": [
-        "layout-5e595e109b0997d4.js"
+        "layout-105685acb63c7252.js"
       ],
       "partial": null,
       "reason": "Site diagnostic log, not interface text."
     },
     {
       "ko": "확인 칸에 \"탈퇴\"를 입력해 주세요.",
-      "new": true,
+      "new": false,
       "routes": [
         "/mypage"
       ],
@@ -2204,7 +2421,7 @@
     },
     {
       "ko": "확인을 위해 \"탈퇴\"를 입력하세요",
-      "new": true,
+      "new": false,
       "routes": [
         "/mypage"
       ],
@@ -2215,176 +2432,80 @@
       "reason": "Translated placeholder retains the exact Korean confirmation token required by the account deletion handler. Tested against repeat translation."
     }
   ],
-  "newMissing": 37,
+  "newMissing": 10,
   "changedChunks": [
-    "webpack-b7c5b47f007d9787.js",
-    "3579-aa404a3c132ebcee.js",
-    "layout-316c74d7c9b59f22.js",
-    "696-6de30a701c5b262b.js",
-    "layout-a1b115677d75bb92.js",
-    "9461-8038430e2c1a36d7.js",
+    "layout-105685acb63c7252.js",
+    "error-3fc636282b5931c2.js",
+    "page-b9835b0584f53342.js",
+    "1454-d1dfc67aa5756d22.js",
+    "1346-1ee427328e954295.js",
+    "2381-ffbbf2b227e32dea.js",
+    "3678-36847d2e2891c0d5.js",
+    "6327-a469d7c223db8b74.js",
+    "page-21e92546d9b96b63.js",
+    "10-db3149c8d036b67a.js",
+    "8520-5b3aaaf7b2adef90.js",
+    "page-4c23210645685400.js",
+    "page-ccc3141940fb8f64.js",
+    "2364-e8436bc1ad2717c2.js",
+    "828-260253d308fdc894.js",
+    "9967-b7ccba7f964ae8bd.js",
+    "page-7554ecc04d709653.js",
+    "page-5b5a75afd592d757.js",
+    "page-b55383783a8e68ff.js",
+    "page-194576603358f7fb.js",
+    "175-ba3754b1373002b9.js",
+    "674-3d4ea53325684891.js",
+    "9559-9d010f4e8c16e81f.js",
+    "page-59770ee149cda236.js",
+    "9988-3603f82f549cec39.js",
+    "page-9d377277b254cc96.js",
+    "page-62ec1f0bf3bc85ab.js",
+    "page-3680e7be864ea21b.js",
+    "8107-f2cfec7a866d7270.js",
+    "899-533593d7a553a474.js",
+    "page-358923a634a28e0c.js",
+    "page-7c5d199585db2b55.js",
+    "page-6b5a14b9f214f1d7.js",
+    "page-a8cf42722fc4cbcd.js",
+    "7316-9fad130c8bc24504.js",
+    "page-a9d5429f167fe946.js",
+    "page-07aa2e217304e2f0.js"
+  ],
+  "removedChunks": [
     "layout-5e595e109b0997d4.js",
     "error-748db5c22c9e1636.js",
-    "not-found-694f66391796bab5.js",
-    "page-d8234cd5fb9a03d3.js",
-    "page-dc1eb13df64e2153.js",
     "page-335d0e13ebaba596.js",
-    "213-5a12fe1037045998.js",
-    "7176-9a61763cad23fc7b.js",
+    "1454-38c7ba8a55743ffe.js",
+    "9992-17776889079a5f70.js",
     "9554-8d2f8d536a9d5944.js",
     "3678-35643e8267978119.js",
     "6327-ce6e3eca75e56459.js",
     "page-5f6d97ced10ad431.js",
     "10-3a25d7691c7a4822.js",
-    "2991-8baa4126a668d81e.js",
-    "page-6cce4989ccbd2196.js",
+    "8520-fe2213f596aeaba2.js",
     "page-8c80e0c88d8ecfbc.js",
-    "page-26e9b604f095cc37.js",
     "page-f4c7a60e9cbdbab0.js",
-    "page-84c0b0c759719f5d.js",
     "2364-bee63cce2af0b6cb.js",
-    "page-67c206bb3494b88d.js",
     "828-b79b8c8af1b3e530.js",
-    "page-73853a02ce9a1729.js",
-    "page-dee1efdfc6c382e6.js",
-    "page-2c96a153bf2c588c.js",
-    "6898-7a940f7d0bcf076e.js",
-    "page-62fe0f5fab0a26a0.js",
-    "page-a0963b562bc01696.js",
-    "page-c29abe4e586ba386.js",
-    "7911-fafe613d99af28d1.js",
     "page-5779ed6307c45137.js",
-    "page-20c90b2cb8272b4b.js",
-    "page-0750e2c6070b085d.js",
-    "page-6a78df5ddfff5ebe.js",
-    "page-71818c327eb4cf91.js",
-    "page-8bc8c96a116fb979.js",
-    "page-d188d9467388b058.js",
-    "page-5d2269f2e110081b.js",
-    "page-0745bef52fd32b0c.js",
-    "page-0c449d19b8def8a7.js",
-    "page-61646c2dc70bd3f1.js",
-    "page-d82cf89ad8e57ebd.js",
     "page-854f031a05f5854c.js",
     "page-44e3d8b23f003dd7.js",
     "page-68d43a252df38cfc.js",
-    "3319-e88c16d1207bfe0a.js",
     "2763-244bb16dc72d44f9.js",
     "page-e18d9789a12cdef9.js",
+    "9434-7dbb3005998df973.js",
     "page-ccdbdd8370c2dd18.js",
     "page-f988d927d6373752.js",
     "page-3dd0bafee94196d2.js",
-    "page-e979ae00e68bd7a1.js",
-    "page-038f81307721b199.js",
-    "page-0e06c896f041a075.js",
-    "page-9f1be8be9381c0e1.js",
-    "page-2794c16444094062.js",
     "915-db9d3e33b459b3b7.js",
+    "899-0ce363616146b124.js",
     "page-5449cb34ebf734ca.js",
     "page-70564784b1ce14e3.js",
-    "page-f7867c2ef75fc5ff.js",
     "page-962328f7beb21d15.js",
-    "page-4b4bb373fbdc3c06.js",
     "page-ba27f599ae572e63.js",
-    "page-b33610ba5ac15aae.js",
-    "page-c79a4bfeed49f009.js",
-    "page-f6b5db5ece3ce385.js",
-    "page-2d26632290a19d5c.js",
-    "page-dc038397a63f37fb.js",
-    "page-5933e34d9fbb260b.js",
-    "page-46be1fc2963a7922.js",
+    "1678-b7535dc49f67216f.js",
     "page-3a8e5fa37b2e5641.js",
-    "6756-a1526ed849360c55.js",
-    "page-0aca444acaa1e93c.js",
-    "page-5bf36719b730e316.js",
-    "page-317fd6bd3825af4b.js",
-    "page-2c6e0ba0277c794e.js",
-    "page-43974ba13ceda697.js",
-    "page-0187eb1915ba2e7e.js"
-  ],
-  "removedChunks": [
-    "webpack-b1b84a3bab6db920.js",
-    "2027-5dd460150e6c3072.js",
-    "layout-2002915a094e7da9.js",
-    "696-69eb17ffb3738906.js",
-    "layout-9476d2f69e0f37e3.js",
-    "9461-eb1ab55b75257577.js",
-    "layout-6178d7f22348c184.js",
-    "error-aba41af9ff8eca02.js",
-    "not-found-9e7439757456f709.js",
-    "page-fd92e8340f02b4e7.js",
-    "page-be1cc5147fb5cc2f.js",
-    "page-32823d19dcff30c1.js",
-    "213-600eb125301a4f75.js",
-    "7176-16f02822436407f5.js",
-    "9554-2b84d87ebd280f47.js",
-    "3678-6985fd99c70f267c.js",
-    "1294-ea247e3f32c260dd.js",
-    "page-93fb750e780e2abe.js",
-    "10-7107743f1e11fca7.js",
-    "2991-5a2d0bb7067e18c4.js",
-    "page-916cabc7d848eeb7.js",
-    "page-61344d62abdf1649.js",
-    "page-047204145bf6b235.js",
-    "page-fd11a5d6b647799c.js",
-    "page-f083cd9811b68ee1.js",
-    "2364-ed6a7bdb5c165691.js",
-    "page-c82f428859d4220e.js",
-    "828-0ca764267a232c02.js",
-    "page-03101ff689cc48d9.js",
-    "page-f0fb95daf34f6b30.js",
-    "page-c8914afeb0a9b39e.js",
-    "6898-09921ec4e1c41f6b.js",
-    "page-0a0159090f171052.js",
-    "page-65cdc6ceebeec8a6.js",
-    "page-ef65ba0cc7ed2d2b.js",
-    "page-7fb7e712066a80ed.js",
-    "page-1242f48ce9122159.js",
-    "page-7df0cfa913321d8a.js",
-    "page-12b2dac78a874ddc.js",
-    "page-e162a8331caf4fe2.js",
-    "page-4a3723fe1b106d8e.js",
-    "page-4b321339d3552cbb.js",
-    "page-437cbe41e0714325.js",
-    "page-289e5de3767648bf.js",
-    "page-51d84257fd7bcd7c.js",
-    "page-537771c997f6280e.js",
-    "page-8eefe9a396643d5f.js",
-    "page-57410595629c6482.js",
-    "page-1167ea16b123849e.js",
-    "page-0ec2e46bed750e31.js",
-    "3319-e974c88003d061b0.js",
-    "2763-ce12c9ccb9038089.js",
-    "page-81e1abf33daa9f6e.js",
-    "page-883a27e9b3e000bb.js",
-    "page-d1fdc260657dfb14.js",
-    "page-fcc789b34fd75f53.js",
-    "page-9631176e53437bf4.js",
-    "page-8b92532207b60d3c.js",
-    "page-93a8e9fe080e4c2a.js",
-    "page-aeda35cca3bdc037.js",
-    "page-ab90f05dfc4bff0b.js",
-    "915-97729a43d78a7344.js",
-    "page-fbe31e5e41f9df5b.js",
-    "page-57c393e578623c09.js",
-    "page-8a87a034bee804e6.js",
-    "page-ce628bbab41af881.js",
-    "page-2521941ed84436da.js",
-    "page-625e1ae034493bf0.js",
-    "page-490474dbb38be9d5.js",
-    "page-35fdf4157b3908ce.js",
-    "page-f466010a137a8aaa.js",
-    "page-449db90af72fdc42.js",
-    "page-9a48d8761801fb1e.js",
-    "page-330aea988e7c736f.js",
-    "page-85b7ca00f43fa360.js",
-    "page-40ff9678888ec229.js",
-    "6756-a6a9054a333de65c.js",
-    "page-6feaa200b71a6bd2.js",
-    "page-1f0c88dd50ca25f4.js",
-    "page-40c8ff4787510006.js",
-    "page-92216b3335f13c32.js",
-    "page-38ed56f84b6e6f10.js",
-    "page-b64526b09120ee54.js"
+    "page-317fd6bd3825af4b.js"
   ]
 }

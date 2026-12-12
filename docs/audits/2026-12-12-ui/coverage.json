@@ -1,0 +1,4186 @@
+{
+  "classChecks": [
+    {
+      "name": "Night Lord",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Night Lord",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Night Walker",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Night Walker",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Dark Knight",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Dark Knight",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Demon Slayer",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Demon Slayer",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Demon Avenger",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Demon Avenger",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Dual Blade",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Dual Blade",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Lara",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Lara",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Lethe",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Lethe",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Ren",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Ren",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Luminous",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Luminous",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Mercedes",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Mercedes",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Mechanic",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Mechanic",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Mihile",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png",
+        "/linkskill/mihile.png"
+      ],
+      "scroll": 1200,
+      "selected": "Mihile",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Buccaneer",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Buccaneer",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Battle Mage",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Battle Mage",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Bowmaster",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Bowmaster",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Blaster",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Blaster",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Bishop",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Bishop",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Shadower",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Shadower",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Dawn Warrior",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Dawn Warrior",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Thunder Breaker",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Thunder Breaker",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Marksman",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Marksman",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Adele",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Adele",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Aran",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Aran",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Ark",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Ark",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Fire/Poison",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Fire/Poison",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Ice/Lightning",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Ice/Lightning",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Evan",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Evan",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Angelic Buster",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Angelic Buster",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Wild Hunter",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Wild Hunter",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Wind Archer",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Wind Archer",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Shade",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Shade",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Illium",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Illium",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Xenon",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Xenon",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Zero",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Zero",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Cadena",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Cadena",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Kaiser",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Kaiser",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Kain",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Kain",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Khali",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Khali",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Cannoneer",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Cannoneer",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Corsair",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Corsair",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Kinesis",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Kinesis",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Paladin",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Paladin",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Pathfinder",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Pathfinder",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Phantom",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Phantom",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Blaze Wizard",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Blaze Wizard",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Hoyoung",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Hoyoung",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Hero",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Hero",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Hayato",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Hayato",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Mo Xuan",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Mo Xuan",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Lynn",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Lynn",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Kanna",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Kanna",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Sia Astelle",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Sia Astelle",
+      "unreleased": 0,
+      "width": 1200
+    },
+    {
+      "name": "Erel Light",
+      "broken": [
+        "/doping_v2/candy.png",
+        "/doping_v2/house.png",
+        "/doping_v2/apple.png",
+        "/doping_v2/tengu.png",
+        "/linkskill/kanna.png",
+        "/linkskill/mukhyun.png"
+      ],
+      "scroll": 1200,
+      "selected": "Erel Light",
+      "unreleased": 0,
+      "width": 1200
+    }
+  ],
+  "routeChecks": [
+    {
+      "route": "/en/cube-fire",
+      "scroll": 390,
+      "text": "Favorite\nEdit\nPotential · Bonus Stat Efficiency\n\nEstimates the cubes, Rebirth Flames, and mesos needed to reach target Potential and Bonus Stats.\n\nSearch\n1\nSearch an IGN to load equipped items.\n2\nSelect equipment and target stats.\n3\nCompare expected attempts and costs by cube and flame type.\n\nAlso available from Favorites above or the top search bar.",
+      "width": 390
+    },
+    {
+      "route": "/en/info",
+      "scroll": 390,
+      "text": "Favorite\nEdit\n캐릭터 정보\n\n닉네임 하나로 캐릭터 정보를 한눈에 봅니다.\n\n검색\n1\n닉네임을 검색해 캐릭터를 불러옵니다.\n2\n과거 날짜로 검색하거나 장비 프리셋을 바꿔 볼 수 있습니다.\n3\n캐릭터 카드 위 퀵바에서 아래 기능을 바로 쓸 수 있습니다.\n상단 퀵바\n이미지 저장 · 복사\n캐릭터 카드를 이미지로 저장하거나 클립보드에 복사합니다.\n히스토리\n이 캐릭터의 지난 기록을 날짜별로 봅니다.\n배지 리스트\n캐릭터가 받은 배지를 모아 봅니다.\n아이템 점수 라벨 기준\n장비마다 붙는 점수 라벨의 기준표입니다.\n캐릭터 비교\n다른 캐릭터와 스펙을 나란히 비교합니다.\n강화 시뮬레이션 · 유니온 챔피언 · 유니온 · 보스 수익 · 코디 분석\n이 캐릭터로 해당 페이지를 바로 엽니다.\n\n위 즐겨찾기나 상단 검색창으로도 바로 볼 수 있어요.",
+      "width": 390
+    },
+    {
+      "route": "/en/spec-order",
+      "scroll": 390,
+      "text": "Favorite\nEdit\nProgression Order\n\nRanks the next upgrades by Combat Power gain per meso.\n\nCompare Symbol, HEXA, Star Force, and Potential upgrades together.\n\nAdd custom upgrade steps using equipment from Item Maker or the simulators.\n\nSearch\n1\nSearch an IGN to load current stats.\n2\nRanks upgrades by stat gain per meso.\n\nAlso available from Favorites above or the top search bar.",
+      "width": 390
+    },
+    {
+      "route": "/en/manual/result",
+      "scroll": 390,
+      "text": "Favorite\nEdit\nManual Mode\nCharacter\nEfficiency∙Boss Clear Spec\nHEXA Core Order\nBossing Setup Optimization\nNo character result yet\nEnter your spec on the Input page and press the Result button to see detailed results here.\nGo to Input page",
+      "width": 390
+    },
+    {
+      "route": "/en/manual/hexa",
+      "scroll": 390,
+      "text": "Favorite\nEdit\nManual Mode\nCharacter\nEfficiency∙Boss Clear Spec\nHEXA Core Order\nBossing Setup Optimization\nNo character result yet\nEnter your spec on the Input page and press the Result button to see detailed results here.\nGo to Input page",
+      "width": 390
+    },
+    {
+      "route": "/en/manual/optimizer",
+      "scroll": 390,
+      "text": "Favorite\nEdit\nManual Mode\nCharacter\nEfficiency∙Boss Clear Spec\nHEXA Core Order\nBossing Setup Optimization\nNo character result yet\nEnter your spec on the Input page and press the Result button to see detailed results here.\nGo to Input page",
+      "width": 390
+    },
+    {
+      "route": "/en/simulator/cube",
+      "scroll": 390,
+      "text": "Favorite\nEdit\nPotential Simulator\nBonus Potential Simulator\nStar Force Simulator\nRebirth Flame Simulator\nGrindstone Simulator\nInner Ability Simulator\nSoul Amplification Simulator\nPotential Simulator\nReset All\nMVP Grade\nNormal\nSilver\nGold\nMVP Diamond\nRed\nStarting Grade\nRare\nEpic\nUnique\nLegendary\nMini-Game\nMiracle OFF\nMiracle ON\nMain Stat(Item Score Criteria)\nSTR\nDefault\nDEX\nINT\nLUK\nSelect Equipment\nLv 120~200\nLv 201~250\nWeapon\nSecondary Weapon\nHat\nTop\nBottom\nGloves\nShoes\nCape\nShoulder\nBelt\nFace Accessory\nEye Accessory\nEarrings\nRing\nPendant\nMechanical Heart\nEmblem\nPrime Cube cost\n×100M mesos\nLeg",
+      "width": 390
+    },
+    {
+      "route": "/en/simulator/fire",
+      "scroll": 390,
+      "text": "Favorite\nEdit\nPotential Simulator\nBonus Potential Simulator\nStar Force Simulator\nRebirth Flame Simulator\nGrindstone Simulator\nInner Ability Simulator\nSoul Amplification Simulator\nRebirth Flame Simulator\nReset All\nMVP Grade\nNormal\nSilver\nGold\nMVP Diamond\nRed\nRefund Type\nBlazing\nBlack\nAbyss\nMain Stat(Item Score Criteria)\nSTR\nDefault\nDEX\nINT\nLUK\nRebirth Flame Info\nBlazing Rebirth Flame\n(0 Mesos\nPrice (Mesos)\nOwned Qty\nBlack Rebirth Flame\n(Lock Base Price)\nPrice (Mesos)\nOwned Qty\nAbyss Rebirth Flame\n(90,000,000 Mesos\nPrice (Mesos)\nOwned Qty\nRefund Simulator\nPlease select an item\nUse Mesos\n0 Mesos\n",
+      "width": 390
+    }
+  ],
+  "assetChecks": [
+    {
+      "url": "/hexaskill/NightLord_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/NightLord_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/NightLord_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/NightLord_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/NightLord_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/NightLord_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/NightLord_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/NightLord_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/NightLord_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/NightLord_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/NightLord_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/NightLord_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/NightWalker_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/NightWalker_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/NightWalker_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/NightWalker_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/NightWalker_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/NightWalker_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/NightWalker_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/NightWalker_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/NightWalker_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/NightWalker_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/NightWalker_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/NightWalker_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DarkKnight_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DarkKnight_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DarkKnight_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DarkKnight_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DarkKnight_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DarkKnight_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DarkKnight_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DarkKnight_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DarkKnight_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DarkKnight_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DarkKnight_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DarkKnight_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DemonSlayer_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DemonSlayer_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DemonSlayer_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DemonSlayer_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DemonSlayer_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DemonSlayer_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DemonSlayer_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DemonSlayer_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DemonSlayer_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DemonSlayer_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DemonSlayer_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DemonSlayer_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DemonAvenger_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DemonAvenger_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DemonAvenger_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DemonAvenger_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DemonAvenger_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DemonAvenger_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DemonAvenger_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DemonAvenger_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DemonAvenger_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DemonAvenger_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DemonAvenger_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DemonAvenger_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DualBlader_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DualBlader_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DualBlader_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DualBlader_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DualBlader_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DualBlader_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DualBlader_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DualBlader_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DualBlader_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DualBlader_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DualBlader_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/DualBlader_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Lara_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Lara_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Lara_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Lara_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Lara_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Lara_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Lara_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Lara_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Lara_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Lara_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Lara_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Lara_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Lethe_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Lethe_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Lethe_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Lethe_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Lethe_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Lethe_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Lethe_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Lethe_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Lethe_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Lethe_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Lethe_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Lethe_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Len_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Len_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Len_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Len_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Len_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Len_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Len_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Len_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Len_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Len_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Len_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Len_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Luminous_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Luminous_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Luminous_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Luminous_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Luminous_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Luminous_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Luminous_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Luminous_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Luminous_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Luminous_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Luminous_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Luminous_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Mercedes_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Mercedes_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Mercedes_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Mercedes_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Mercedes_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Mercedes_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Mercedes_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Mercedes_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Mercedes_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Mercedes_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Mercedes_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Mercedes_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Mechanic_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Mechanic_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Mechanic_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Mechanic_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Mechanic_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Mechanic_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Mechanic_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Mechanic_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Mechanic_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Mechanic_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Mechanic_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Mechanic_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Mikhail_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Mikhail_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Mikhail_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Mikhail_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Mikhail_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Mikhail_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Mikhail_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Mikhail_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Mikhail_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Mikhail_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Mikhail_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Mikhail_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Viper_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Viper_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Viper_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Viper_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Viper_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Viper_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Viper_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Viper_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Viper_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Viper_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Viper_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Viper_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/BattleMage_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/BattleMage_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/BattleMage_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/BattleMage_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/BattleMage_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/BattleMage_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/BattleMage_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/BattleMage_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/BattleMage_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/BattleMage_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/BattleMage_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/BattleMage_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Bowmaster_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Bowmaster_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Bowmaster_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Bowmaster_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Bowmaster_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Bowmaster_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Bowmaster_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Bowmaster_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Bowmaster_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Bowmaster_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Bowmaster_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Bowmaster_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Blaster_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Blaster_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Blaster_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Blaster_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Blaster_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Blaster_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Blaster_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Blaster_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Blaster_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Blaster_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Blaster_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Blaster_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Bishop_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Bishop_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Bishop_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Bishop_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Bishop_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Bishop_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Bishop_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Bishop_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Bishop_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Bishop_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Bishop_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Bishop_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Shadower_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Shadower_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Shadower_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Shadower_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Shadower_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Shadower_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Shadower_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Shadower_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Shadower_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Shadower_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Shadower_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Shadower_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/SoulMaster_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/SoulMaster_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/SoulMaster_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/SoulMaster_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/SoulMaster_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/SoulMaster_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/SoulMaster_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/SoulMaster_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/SoulMaster_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/SoulMaster_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/SoulMaster_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/SoulMaster_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Striker_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Striker_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Striker_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Striker_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Striker_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Striker_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Striker_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Striker_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Striker_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Striker_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Striker_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Striker_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Marksman_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Marksman_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Marksman_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Marksman_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Marksman_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Marksman_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Marksman_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Marksman_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Marksman_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Marksman_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Marksman_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Marksman_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Adele_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Adele_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Adele_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Adele_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Adele_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Adele_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Adele_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Adele_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Adele_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Adele_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Adele_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Adele_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Aran_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Aran_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Aran_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Aran_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Aran_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Aran_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Aran_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Aran_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Aran_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Aran_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Aran_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Aran_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Ark_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Ark_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Ark_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Ark_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Ark_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Ark_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Ark_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Ark_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Ark_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Ark_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Ark_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Ark_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/ArchMageFP_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/ArchMageFP_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/ArchMageFP_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/ArchMageFP_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/ArchMageFP_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/ArchMageFP_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/ArchMageFP_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/ArchMageFP_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/ArchMageFP_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/ArchMageFP_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/ArchMageFP_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/ArchMageFP_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/ArchMageTC_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/ArchMageTC_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/ArchMageTC_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/ArchMageTC_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/ArchMageTC_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/ArchMageTC_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/ArchMageTC_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/ArchMageTC_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/ArchMageTC_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/ArchMageTC_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/ArchMageTC_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/ArchMageTC_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Evan_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Evan_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Evan_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Evan_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Evan_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Evan_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Evan_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Evan_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Evan_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Evan_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Evan_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Evan_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/AngelicBuster_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/AngelicBuster_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/AngelicBuster_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/AngelicBuster_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/AngelicBuster_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/AngelicBuster_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/AngelicBuster_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/AngelicBuster_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/AngelicBuster_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/AngelicBuster_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/AngelicBuster_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/AngelicBuster_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/WildHunter_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/WildHunter_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/WildHunter_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/WildHunter_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/WildHunter_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/WildHunter_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/WildHunter_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/WildHunter_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/WildHunter_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/WildHunter_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/WildHunter_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/WildHunter_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/WindBreaker_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/WindBreaker_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/WindBreaker_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/WindBreaker_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/WindBreaker_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/WindBreaker_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/WindBreaker_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/WindBreaker_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/WindBreaker_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/WindBreaker_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/WindBreaker_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/WindBreaker_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Eunwol_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Eunwol_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Eunwol_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Eunwol_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Eunwol_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Eunwol_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Eunwol_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Eunwol_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Eunwol_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Eunwol_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Eunwol_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Eunwol_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Illium_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Illium_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Illium_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Illium_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Illium_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Illium_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Illium_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Illium_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Illium_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Illium_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Illium_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Illium_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Xenon_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Xenon_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Xenon_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Xenon_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Xenon_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Xenon_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Xenon_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Xenon_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Xenon_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Xenon_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Xenon_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Xenon_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Zero_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Zero_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Zero_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Zero_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Zero_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Zero_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Zero_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Zero_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Zero_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Zero_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Zero_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Zero_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Cadena_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Cadena_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Cadena_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Cadena_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Cadena_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Cadena_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Cadena_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Cadena_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Cadena_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Cadena_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Cadena_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Cadena_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kaiser_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kaiser_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kaiser_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kaiser_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kaiser_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kaiser_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kaiser_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kaiser_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kaiser_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kaiser_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kaiser_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kaiser_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kain_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kain_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kain_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kain_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kain_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kain_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kain_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kain_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kain_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kain_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kain_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kain_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Khali_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Khali_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Khali_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Khali_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Khali_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Khali_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Khali_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Khali_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Khali_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Khali_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Khali_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Khali_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/CannonMaster_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/CannonMaster_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/CannonMaster_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/CannonMaster_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/CannonMaster_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/CannonMaster_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/CannonMaster_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/CannonMaster_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/CannonMaster_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/CannonMaster_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/CannonMaster_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/CannonMaster_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Captain_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Captain_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Captain_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Captain_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Captain_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Captain_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Captain_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Captain_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Captain_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Captain_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Captain_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Captain_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kinesis_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kinesis_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kinesis_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kinesis_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kinesis_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kinesis_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kinesis_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kinesis_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kinesis_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kinesis_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kinesis_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kinesis_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Palladin_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Palladin_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Palladin_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Palladin_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Palladin_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Palladin_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Palladin_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Palladin_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Palladin_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Palladin_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Palladin_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Palladin_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/PathFinder_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/PathFinder_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/PathFinder_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/PathFinder_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/PathFinder_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/PathFinder_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/PathFinder_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/PathFinder_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/PathFinder_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/PathFinder_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/PathFinder_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/PathFinder_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Phantom_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Phantom_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Phantom_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Phantom_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Phantom_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Phantom_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Phantom_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Phantom_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Phantom_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Phantom_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Phantom_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Phantom_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/FlameWizard_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/FlameWizard_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/FlameWizard_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/FlameWizard_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/FlameWizard_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/FlameWizard_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/FlameWizard_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/FlameWizard_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/FlameWizard_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/FlameWizard_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/FlameWizard_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/FlameWizard_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Hoyeong_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Hoyeong_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Hoyeong_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Hoyeong_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Hoyeong_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Hoyeong_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Hoyeong_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Hoyeong_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Hoyeong_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Hoyeong_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Hoyeong_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Hoyeong_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Hero_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Hero_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Hero_12.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Hero_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Hero_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Hero_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Hero_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Hero_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Hero_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Hero_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Hero_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Hero_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Hayato_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Hayato_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Hayato_12.png",
+      "status": 404,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/hexaskill/Hayato_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Hayato_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Hayato_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Hayato_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Hayato_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Hayato_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Hayato_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Hayato_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Hayato_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Lynn_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Lynn_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Lynn_12.png",
+      "status": 404,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/hexaskill/Lynn_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Lynn_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Lynn_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Lynn_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Lynn_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Lynn_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Lynn_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Lynn_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Lynn_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Moxuan_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Moxuan_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Moxuan_12.png",
+      "status": 404,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/hexaskill/Moxuan_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Moxuan_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Moxuan_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Moxuan_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Moxuan_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Moxuan_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Moxuan_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Moxuan_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Moxuan_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kanna_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kanna_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kanna_12.png",
+      "status": 404,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/hexaskill/Kanna_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kanna_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kanna_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kanna_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kanna_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kanna_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kanna_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kanna_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Kanna_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Sia_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Sia_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Sia_12.png",
+      "status": 404,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/hexaskill/Sia_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Sia_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/icon/icon_guide.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Sia_8.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Sia_9.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Sia_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Sia_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Sia_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Sia_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Sia_11.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Erel_1.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Erel_10.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Erel_12.png",
+      "status": 404,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/hexaskill/Erel_2.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Erel_7.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Erel_8.png",
+      "status": 404,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/hexaskill/Erel_9.png",
+      "status": 404,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "/hexaskill/Erel_3.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Erel_4.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Erel_5.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Erel_6.png",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/hexaskill/Erel_11.png",
+      "status": 200,
+      "type": "image/png"
+    }
+  ],
+  "classChecksNote": "Initial local-cache misses were resolved by public browser captures: candy, house, apple, tengu, kanna, mukhyun and mihile. Settled Sia recheck: no broken images. All 54 selections were inspected; not all were reselected after capture.",
+  "infoSettledRecheck": {
+    "width": 320,
+    "scrollWidth": 320,
+    "translated": true
+  },
+  "localPreset": {
+    "ign": "MSAudit261212",
+    "reloadedLevel": 289,
+    "exportedLevel": 289,
+    "exportJsonVerified": true,
+    "keyboardSelection": true,
+    "import": "Blocked by browser file-URL access setting",
+    "cloudWritten": false
+  },
+  "picker": [
+    {
+      "viewport": 320,
+      "left": 8,
+      "right": 312
+    },
+    {
+      "viewport": 768,
+      "left": 364,
+      "right": 704
+    }
+  ],
+  "languageRoundTrip": {
+    "passed": true,
+    "level": 289,
+    "region": "gms"
+  },
+  "budgetFixture": {
+    "synthetic": true,
+    "before": {
+      "clientWidth": 286,
+      "scrollWidth": 453
+    },
+    "after": {
+      "clientWidth": 286,
+      "scrollWidth": 286
+    },
+    "start": [
+      17,
+      18
+    ],
+    "target": [
+      22,
+      25
+    ],
+    "probabilityRange": [
+      75.25,
+      90.5
+    ]
+  },
+  "equipmentFixture": {
+    "synthetic": true,
+    "width": 318,
+    "scrollWidth": 318,
+    "viewport": 320
+  },
+  "tooltip": {
+    "menuClosed": true,
+    "initializedHoverRetention": true,
+    "pointerLeaveDismissal": true,
+    "pinnedEscapeDismissal": true,
+    "earlyChecks": "Repeated after initialization; native fixture Escape does not dismiss the unmodified layer"
+  },
+  "calculator": {
+    "preview": "blocked",
+    "result": "blocked",
+    "inputsPreserved": true,
+    "freshSuccess": false
+  }
+}

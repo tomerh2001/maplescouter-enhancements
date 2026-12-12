@@ -263,3 +263,10 @@ html[lang="en"]:is([data-msfix-route="cube"], [data-msfix-route="cube-additional
   overflow: visible;
   text-overflow: clip;
 }
+
+/* The live budget probability is longer in English. Keep both star counts
+   and the complete probability range visible on phone-sized cards. */
+html[lang="en"][data-msfix-route="starforce"] main p[aria-live="polite"].whitespace-nowrap {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}

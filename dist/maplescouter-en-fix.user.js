@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         MapleScouter Enhancements
 // @namespace    https://github.com/tomerh2001/maplescouter-en-fix
-// @version      1.7.20
+// @version      1.7.21
 // @description  Full GMS English for maplescouter.com, a character picker with auto-save, cloud sync by IGN and history on the Character page, and it remembers your language and server and removes ads.
 // @author       tomerh2001
 // @license      MIT
@@ -9,7 +9,7 @@
 // @match        https://www.maplescouter.com/*
 // @run-at       document-start
 // @grant        none
-// @require      https://raw.githubusercontent.com/tomerh2001/maplescouter-enhancements/main/dist/msfix-data.js?v=1.7.20
+// @require      https://raw.githubusercontent.com/tomerh2001/maplescouter-enhancements/main/dist/msfix-data.js?v=1.7.21
 // @updateURL    https://raw.githubusercontent.com/tomerh2001/maplescouter-enhancements/main/dist/maplescouter-en-fix.user.js
 // @downloadURL  https://raw.githubusercontent.com/tomerh2001/maplescouter-enhancements/main/dist/maplescouter-en-fix.user.js
 // @supportURL   https://github.com/tomerh2001/maplescouter-enhancements/issues
@@ -376,6 +376,23 @@
 
   // Built-in dynamic rules — run after dict/JSON rules miss.
   function builtinRules(t, d) {
+    var apiCritical = t.match(/^API 갱신 세팅기준(?:\((.+)\))? 크리티컬 확률이 ([\d.]+)%입니다\.\(경고문과 달리 인게임이 100%라면 캐시샵 접속 후 갱신 버튼을 눌러주세요\.\)$/);
+    if (apiCritical) return 'Critical Rate at the last API refresh' +
+      (apiCritical[1] ? ' (' + (d.dict[apiCritical[1]] || apiCritical[1]) + ')' : '') + ': ' + apiCritical[2] +
+      '%. If the in-game value is 100%, enter the Cash Shop, then refresh.';
+    var sample = t.match(/^([\d,.]+)만 근처 표본 \((?:([\d,.]+)만~([\d,.]+)만|(표본 부족))( · 표본 적음)?\)$/);
+    if (sample) return 'Samples near ' + koreanNumberToEnglish(sample[1] + '만') + ' (' +
+      (sample[4] ? 'Insufficient samples' : koreanNumberToEnglish(sample[2] + '만') + '–' + koreanNumberToEnglish(sample[3] + '만')) +
+      (sample[5] ? ' · Small sample' : '') + ')';
+    var flameReference = t.match(/^1추 환산 \(실제 (?:([2-7])추|(공마추옵 없음))\)$/);
+    if (flameReference) return 'Flame 1 equivalent (actual: ' + (flameReference[1] ? 'Flame ' + flameReference[1] : 'No ATT/MATT Bonus Stats') + ')';
+    var levelAdjusted = t.match(/^렙제 보정 \(보정 전 ([\d,]+)급\)$/);
+    if (levelAdjusted) return 'Level-adjusted (before adjustment: ' + levelAdjusted[1] + ')';
+    var replacement = t.match(/^(.+) · 교체 시 (추가|감소) \(장비 1개 기준\)([\s\S]*)$/);
+    if (replacement) return (d.dict[replacement[1]] || replacement[1]) + ' · ' +
+      (replacement[2] === '추가' ? 'Gained' : 'Lost') + ' on replacement (per 1 item)' + hangulRunPass(replacement[3], d);
+    var equipmentSuffix = t.match(/^(.+)( 스펙업 루트| 수치 비교| 제작에 실패했습니다\.|의 표본이 없습니다\.)$/);
+    if (equipmentSuffix) return (d.dict[equipmentSuffix[1]] || equipmentSuffix[1]) + d.dict[equipmentSuffix[2]];
     var criticalWarning = t.match(/^현재 인게임(?:\((.+)\))? 크리티컬 확률이 ([\d.]+)%입니다\.$/);
     if (criticalWarning) return 'Current in-game Critical Rate' +
       (criticalWarning[1] ? ' (' + (d.dict[criticalWarning[1]] || criticalWarning[1]) + ')' : '') + ': ' + criticalWarning[2] + '%.';
@@ -1339,6 +1356,7 @@
     var clarified = clarifiedControlLabel(v, label && label.htmlFor, location.pathname);
     if (clarified) { if (v !== clarified) node.nodeValue = clarified; return; }
     if (isPlayerNameContext(node)) return;
+    if (translateUpgradeFragment(node)) return;
     if (translateBillboardAmount(node)) return;
     if (translateDpsFragment(node)) return;
     if (translateEquipmentSummaryFragment(node)) return;
@@ -1355,6 +1373,23 @@
     if (BADGE_TITLES[shown] && node.parentElement && !node.parentElement.title) {
       node.parentElement.title = BADGE_TITLES[shown];
     }
+  }
+
+  // These short suffixes belong to the equipment rank and Star Force budget
+  // rows. Keep React's amount nodes in place when recalculations update them.
+  function translateUpgradeFragment(node) {
+    var p = node.parentElement, previous = node.previousSibling;
+    if (!p) return false;
+    if (/^\/en\/info\/?$/.test(location.pathname) && p.closest('main') &&
+        previous && previous.nodeType === 3 && /^\d+$/.test(previous.nodeValue)) {
+      var rank = {'위 ':'. ', '위 · ':'. · '}[node.nodeValue];
+      if (rank) { node.nodeValue = rank; return true; }
+    }
+    if (/^\/en\/starforce\/?$/.test(location.pathname) && p.tagName === 'P' && p.getAttribute('aria-live') === 'polite') {
+      var budget = {'예산 내 ':'Within budget: ', '성 → ':'★ → ', '성 달성 확률 ':'★ success probability: '}[node.nodeValue];
+      if (budget) { node.nodeValue = budget; return true; }
+    }
+    return false;
   }
 
   // Currency and day units are ambiguous outside this request dialog. Keep
