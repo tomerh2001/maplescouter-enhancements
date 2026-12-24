@@ -1,0 +1,29 @@
+{
+  "version": "1.7.22",
+  "sourceCommit": "13ba9492910699c4db1ac4798339a9f33659392b",
+  "workflow": "https://github.com/tomerh2001/maplescouter-enhancements/actions/runs/51684881091",
+  "tests": 226,
+  "firefoxLint": {
+    "errors": 0,
+    "notices": 0,
+    "warnings": 11
+  },
+  "releaseNotesMatch": true,
+  "sourceArchiveVerified": true,
+  "receipts": {
+    "chrome": {
+      "store": "chrome",
+      "version": "1.7.22",
+      "state": "PENDING_REVIEW",
+      "publishType": "DEFAULT_PUBLISH"
+    },
+    "firefox": {
+      "store": "firefox",
+      "version": "1.7.22",
+      "state": "PENDING_REVIEW",
+      "versionId": 6921487,
+      "channel": "listed",
+      "sourceAttached": true
+    }
+  }
+}
