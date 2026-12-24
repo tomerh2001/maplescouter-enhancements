@@ -270,3 +270,38 @@ html[lang="en"][data-msfix-route="starforce"] main p[aria-live="polite"].whitesp
   white-space: normal;
   overflow-wrap: anywhere;
 }
+
+/* Spectrum roll buttons share a two-column grid. Long costs must fit the
+   button even when the resource cap changes the number of attempts. */
+html[lang="en"][data-msfix-route="spectrum"] main button[class*="h-[54px]"] {
+  min-width: 0;
+  height: auto;
+  min-height: 54px;
+  padding-inline: 6px;
+  white-space: normal;
+  text-wrap: balance;
+  text-align: center;
+}
+
+/* The English desktop labels and IGN search share a 1000px header. */
+html[lang="en"] nav.h-full.min-w-fit.gap-10:has(+ div input) {
+  gap: 24px;
+}
+
+/* Let the farming calculator shrink beside its navigation. The map results
+   have their own horizontal scroller, so only the controls need to reflow. */
+html[lang="en"][data-msfix-route="monster"] main .contents > .flex:has(a[href$="/exp/monster"]) + .flex {
+  min-width: 0;
+}
+html[lang="en"][data-msfix-route="monster"] main .contents > .flex + .flex [class*="tablet:flex-row"] {
+  flex-wrap: wrap;
+}
+html[lang="en"][data-msfix-route="monster"] main .grid[class*="tablet:grid-cols-5"] {
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+}
+@media (max-width: 980px) {
+  html[lang="en"][data-msfix-route="monster"] main .flex.items-center.gap-2:has(> [class*="bg-surface-primary-primary-accent-"]) {
+    display: grid;
+    grid-template-columns: auto 1fr;
+  }
+}

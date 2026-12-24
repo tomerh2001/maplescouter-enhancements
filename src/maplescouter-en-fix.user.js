@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         MapleScouter Enhancements
 // @namespace    https://github.com/tomerh2001/maplescouter-en-fix
-// @version      1.7.21
+// @version      1.7.22
 // @description  Full GMS English for maplescouter.com, a character picker with auto-save, cloud sync by IGN and history on the Character page, and it remembers your language and server and removes ads.
 // @author       tomerh2001
 // @license      MIT
@@ -376,6 +376,30 @@
 
   // Built-in dynamic rules — run after dict/JSON rules miss.
   function builtinRules(t, d) {
+    // The cube simulator also serves whole tables. Only translate known
+    // option names. Leave every separator, probability and trailing zero intact.
+    if (t.includes('\n') && /[ \t]{2,}[\d.]+%$/.test(t)) {
+      var rows = t.split('\n');
+      if (rows.every(function (row) { return /^.+[ \t]{2,}[\d.]+%\r?$/.test(row); })) {
+        return rows.map(function (row) {
+          return row.replace(/^([ \t]*)(.+?)(?=[ \t]{2,}[\d.]+%\r?$)/, function (_, space, option) {
+            return space + (d.dict[option] || option);
+          });
+        }).join('\n');
+      }
+    }
+    var attempts = t.match(/^([\d,]+)회차 강화 결과$/);
+    if (attempts) return 'Attempt ' + attempts[1];
+    var guild = t.match(/^(길드 DPS 합계|상위 5명 DPS 합계) TOP ([\d,]+)$/);
+    if (guild) return 'Top ' + guild[2] + ' guilds · ' + (guild[1] === '길드 DPS 합계' ? 'Total DPS' : 'Top 5 combined DPS');
+    var roster = t.match(/^넥슨 길드원 ([\d,]+)명 중 ([\d,]+)명 집계$/);
+    if (roster) return roster[2] + ' of ' + roster[1] + ' members on Nexon’s roster counted';
+    roster = t.match(/^스카우터에 이 길드로 검색된 ([\d,]+)명 집계$/);
+    if (roster) return 'Members found on MapleScouter: ' + roster[1];
+    roster = t.match(/^· 합계는 상위 ([\d,]+)명$/);
+    if (roster) return '· Total for the top ' + roster[1];
+    var namedLink = t.match(/^(.+) (길드 랭킹|환산) 보기$/);
+    if (namedLink) return namedLink[1] + (namedLink[2] === '길드 랭킹' ? ' guild rankings' : ' equivalent stats');
     var apiCritical = t.match(/^API 갱신 세팅기준(?:\((.+)\))? 크리티컬 확률이 ([\d.]+)%입니다\.\(경고문과 달리 인게임이 100%라면 캐시샵 접속 후 갱신 버튼을 눌러주세요\.\)$/);
     if (apiCritical) return 'Critical Rate at the last API refresh' +
       (apiCritical[1] ? ' (' + (d.dict[apiCritical[1]] || apiCritical[1]) + ')' : '') + ': ' + apiCritical[2] +
@@ -1307,7 +1331,7 @@
     if (/^\/en\/info\/?$/.test(location.pathname) && p && p.closest &&
         p.closest('[role="dialog"]') && p.matches && p.matches('span.min-w-0.flex-1.truncate.text-xs')) return true;
     for (var i = 0; i < 5 && p; i++, p = p.parentElement) {
-      if (p.tagName === 'A' && /[?&]name=/.test(p.getAttribute('href') || '')) return true;
+      if (p.tagName === 'A' && /[?&](?:name|guildName)=/.test(p.getAttribute('href') || '')) return true;
       var cls = (p.className || '').toString();
       if (cls.indexOf('text-mini') !== -1 && cls.indexOf('h-6') !== -1) return true;
     }
@@ -1380,6 +1404,35 @@
   function translateUpgradeFragment(node) {
     var p = node.parentElement, previous = node.previousSibling;
     if (!p) return false;
+    if (/^\/en\/exp\/monster\/?$/.test(location.pathname) && p.tagName === 'TH') {
+      // This is the map bonus, not the world name. The final column uses
+      // multiples of a 30-minute potion, or one full 120-minute potion.
+      var duration = node.nodeValue.match(/^(\d+(?:\.\d+)?)(?:소재|WAP sessions)$/);
+      if (duration) { node.nodeValue = duration[1] + ' × 30 min'; return true; }
+      if (/^(?:1재획|1 WAP)$/.test(node.nodeValue)) { node.nodeValue = '1 × 120 min'; return true; }
+      if (/^(?:버닝|Challenger)$/.test(node.nodeValue)) { node.nodeValue = 'Burning Field'; return true; }
+    }
+    if (/^\/en\/simulator\/spectrum\/?$/.test(location.pathname)) {
+      // The numeric nodes change independently on each roll. Other simulators
+      // use the same Korean labels for different actions and currencies.
+      var part = {'자동 강화':'Auto-enhance', '코어 ':'Cores: ', '누적 사용':'Spent ',
+        '유지':'No change', '회차':'Attempt', '억 메소':'×100M mesos', '취소':'Cancel'}[node.nodeValue];
+      if (p.tagName === 'text') {
+        part = {'공격력':'ATT', 'Attack Power':'ATT', '마력':'M.ATT', 'Magic Attack':'M.ATT',
+          '방어율 무시':'IED', 'Ignore Defense':'IED', '보스 몬스터 데미지':'Boss Dmg',
+          '보스 데미지':'Boss Dmg', 'Boss Damage':'Boss Dmg'}[node.nodeValue];
+      }
+      if (typeof part === 'string') { node.nodeValue = part; return true; }
+    }
+    if (/^\/en\/challengers-guild\/?$/.test(location.pathname)) {
+      var count = node.nodeValue.match(/^([\d,]+(?:\/[\d,]+)?)명$/);
+      if (count) { node.nodeValue = count[1] + ' members'; return true; }
+      var time = node.nodeValue.match(/^(\d{1,2})\. (\d{1,2})\. (오전|오후) (\d{1,2}:\d\d)$/);
+      if (time) {
+        node.nodeValue = time[1] + '/' + time[2] + ' ' + time[4] + (time[3] === '오전' ? ' AM' : ' PM');
+        return true;
+      }
+    }
     if (/^\/en\/info\/?$/.test(location.pathname) && p.closest('main') &&
         previous && previous.nodeType === 3 && /^\d+$/.test(previous.nodeValue)) {
       var rank = {'위 ':'. ', '위 · ':'. · '}[node.nodeValue];
@@ -1561,7 +1614,7 @@
     // This simulator replaces its unamplified card with a Potential card on
     // success. Preserve React's child nodes; its messages are translated by
     // the text-node layer and the stage/count handler above.
-    if (/^\/en\/simulator\/soul\/?$/.test(location.pathname)) return;
+    if (/^\/en\/simulator\/(?:soul|spectrum)\/?$/.test(location.pathname)) return;
     var kids = el.children;
     if (kids.length > 8) return;
     for (var i = 0; i < kids.length; i++) if (!INLINE_TAGS[kids[i].tagName]) return;
@@ -1584,11 +1637,13 @@
   }
 
   var ATTRS = ['placeholder', 'title', 'aria-label', 'alt'];
+  var WATCHED_ATTRS = ATTRS.concat(['src', 'data-msfix-buff-title']);
 
-  // Presentation-only fallback for slots explicitly marked unreleased by the site.
+  // Presentation-only fallback for unreleased slots and named GMS slots without art.
   // Do not change the shared catalog: empty URLs are also used to filter calculations.
   var UNRELEASED_ICON = 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48"><rect x="3" y="3" width="42" height="42" rx="8" fill="none" stroke="#888" stroke-width="2" stroke-dasharray="4 3"/><path d="M16 24h16" stroke="#aaa" stroke-width="3" stroke-linecap="round"/></svg>');
   var unreleasedImages = new WeakMap();
+  var blankSkillKeys = ['하야토 스킬3', '린 스킬3', '묵현 스킬3', '칸나 스킬3', '시아 스킬3', '에렐 스킬3'];
   function repairUnreleasedImage(img) {
     if (img.tagName !== 'IMG') return;
     var src = img.getAttribute('src') || '', alt = img.getAttribute('alt') || '';
@@ -1596,10 +1651,30 @@
     if (old && src !== UNRELEASED_ICON) {
       if (alt === old.shown) img.setAttribute('alt', old.alt);
       unreleasedImages.delete(img);
+      old = null;
       alt = img.getAttribute('alt') || '';
     }
     var card = img.closest('[data-msfix-card-help]');
     var title = card ? card.getAttribute('data-msfix-buff-title') : alt;
+    // React can reuse the same empty image between two different GMS jobs.
+    if (old && old.named && card && title && title !== old.shown) {
+      old.shown = title;
+      img.setAttribute('alt', title);
+    }
+    // The third skill has a name but an empty URL for six GMS classes.
+    // Results construct a path independently. Prefer real art whenever it loads.
+    var blank = card && !src && blankSkillKeys.some(function (key) {
+      return title === key || title === data().i18nPatch[key];
+    });
+    var missing = /^\/hexaskill\/(?:Hayato|Lynn|Moxuan|Kanna|Sia|Erel)_12\.png$/.test(src) && img.complete && img.naturalWidth === 0;
+    if (blank || missing) {
+      var name = (title || '').replace(/^(?:HEXA: |hexa-)/i, '');
+      var fallback = name && name !== 'doping' ? name : 'Skill icon unavailable';
+      unreleasedImages.set(img, {alt:alt, shown:fallback, named:!!blank});
+      img.setAttribute('src', UNRELEASED_ICON);
+      if (alt !== fallback) img.setAttribute('alt', fallback);
+      return;
+    }
     var marked = /^(?:(?:HEXA: |hexa-)?(?:미출시|XXX|Unreleased(?: Mastery Skill)?))$/i.test(title || '');
     if (!marked || (src && src !== '/icon/icon_guide.png' && src !== UNRELEASED_ICON && !/^\/hexaskill\/[\w/.-]+\.png$/.test(src))) return;
     var shown = /Mastery|XXX/.test(title) ? 'Unreleased Mastery Skill' : 'Unreleased Skill';
@@ -1719,7 +1794,7 @@
       }
       fixLogo();
     } catch (e) {} finally {
-      observer.observe(document.body, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ATTRS.concat(['src']) });
+      observer.observe(document.body, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: WATCHED_ATTRS });
     }
     if (qAdded.size || qChar.size || qAttr.size) scheduleFlush();
   }
@@ -1733,12 +1808,15 @@
     if (!observer) { processTree(root); return; }
     observer.disconnect();
     try { processTree(root); } finally {
-      observer.observe(document.body, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ATTRS.concat(['src']) });
+      observer.observe(document.body, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: WATCHED_ATTRS });
     }
   }
 
   function startDomLayer() {
     if (observer) return;
+    document.addEventListener('error', function (event) {
+      if (event.target.tagName === 'IMG' && pathLocale() === 'en') repairUnreleasedImage(event.target);
+    }, true);
     // The observer is ALWAYS attached (even on /ko) so that switching language via
     // the SPA selector — no page reload — still translates dynamically-mounted
     // content. All translate entry points no-op unless the path is /en.
@@ -1750,13 +1828,16 @@
           for (var k = 0; k < m.removedNodes.length; k++) qRemoved.push(m.removedNodes[k]);
           for (var j = 0; j < m.addedNodes.length; j++) qAdded.add(m.addedNodes[j]);
         } else if (m.type === 'characterData') qChar.add(m.target);
-        else if (m.type === 'attributes') qAttr.add(m.target);
+        else if (m.type === 'attributes') {
+          var target = m.attributeName === 'data-msfix-buff-title' ? m.target.querySelector('img') : m.target;
+          if (target) qAttr.add(target);
+        }
       }
       scheduleFlush();
     });
     observer.observe(document.body, {
       childList: true, subtree: true, characterData: true,
-      attributes: true, attributeFilter: ATTRS.concat(['src'])
+      attributes: true, attributeFilter: WATCHED_ATTRS
     });
   }
 

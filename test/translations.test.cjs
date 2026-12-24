@@ -117,7 +117,8 @@ test('reset refunds translate complete dynamic text without changing resource co
   assert.equal(ctx.translateString('X 없는 데까지 — 기운 8 / 15 · 조각 20 / 300'), 'Before the first X: Energy 8 / 15 · Fragments 20 / 300');
 });
 test('derived Cadena card titles and current site labels are translated', () => {
-  for (const [ko,en] of Object.entries(read('data/overrides/2026-10-15.json'))) assert.equal(ctx.translateString(ko),en,ko);
+  const current = {...read('data/overrides/2026-10-15.json'), '매서커':'Chain Arts: Grand Arsenal', '토렌트':'Chain Arts: Cyclone'};
+  for (const [ko,en] of Object.entries(current)) assert.equal(ctx.translateString(ko),en,ko);
   assert.equal(ctx.translateString('마이페이지는 HARD인데 인게임 스케줄러엔 NORMAL로 등록돼 있어요 — 확인하세요'), 'Difficulty mismatch: My Page HARD; in-game schedule NORMAL.');
 });
 
@@ -156,7 +157,9 @@ test('ASCII character names are protected even when they match a translated plac
 });
 
 test('reviewed UI strings work in both i18next and exact DOM text, including whitespace', () => {
-  for (const [ko, en] of Object.entries(reviewed)) {
+  // Evan’s GMS release supersedes the September working name.
+  const current = {...reviewed, '드래곤 소어/버티컬 피니셔':'Dragon Soar / Vertical Plummet'};
+  for (const [ko, en] of Object.entries(current)) {
     assert.equal(patch[ko], en, ko);
     assert.equal(ctx.translateString(ko), en, ko);
     assert.deepEqual(en.match(/{{[^}]+}}/g), ko.match(/{{[^}]+}}/g), ko);
@@ -666,4 +669,66 @@ test('upgrade and budget fragments retain live value nodes and stay scoped', () 
   assert.equal(c.translateUpgradeFragment(parts[2]),true);assert.equal(parts[2].nodeValue,'. · ');
   parts[2].nodeValue='위 ';c.location.pathname='/en/input';assert.equal(c.translateUpgradeFragment(parts[2]),false);
   c.location.pathname='/en/info';parts[1].nodeValue='IGN';assert.equal(c.translateUpgradeFragment(parts[2]),false);
+});
+
+test('December skill names and new feature labels agree in both passes', () => {
+  for (const [ko,en] of Object.entries(read('data/overrides/2026-12-25.json'))) {
+    assert.equal(patch[ko],en,ko);
+    assert.equal(ctx.translateString(ko),en,ko);
+    assert.doesNotMatch(en,/[가-힣]/);
+    assert.ok(ctx.translateString(en) === null || ctx.translateString(en) === en,en);
+  }
+  assert.equal(patch['[천령] 멸식'],'[Divine Will] Final Rest');
+  assert.equal(patch['린 어센트'],'Wild Hunt');
+  assert.equal(patch['프론트라인 포트리스'],'Frontline Fortress');
+  assert.equal(patch['토렌트'],'Chain Arts: Cyclone');
+  assert.equal(patch['매서커'],'Chain Arts: Grand Arsenal');
+  assert.equal(patch['시아 스킬3'],'Stellar Remnants');
+  assert.equal(patch['에렐 스킬3'],'Geis of Lugh');
+  assert.equal(patch['어센틱 스펙트럼 시뮬레이터'],'Sacred Spectrum Simulator');
+});
+
+test('Potential tables keep decimal precision, whitespace and level caps', () => {
+  for (const stat of ['STR','DEX','INT','LUK']) for (const amount of [1,2]) {
+    const table='\nSTR +20    0.02488%\n최대 MP +100    0.1200%\n캐릭터 기준 9레벨 당 '+stat+' +'+amount+' (최대 300레벨)    6.09199%\n    ';
+    const translated=ctx.translateString(table);
+    assert.equal(translated,'\nSTR +20    0.02488%\nMax MP +100    0.1200%\nPer 9 character levels: '+stat+' +'+amount+' (up to Lv. 300)    6.09199%\n    ');
+    assert.deepEqual(translated.match(/[\d.]+%/g),table.match(/[\d.]+%/g));
+  }
+});
+
+test('guild DPS and member counts preserve guild names and distinguish the two rankings', () => {
+  assert.equal(ctx.translateString('넥슨 길드원 220명 중 205명 집계'),'205 of 220 members on Nexon’s roster counted');
+  assert.equal(ctx.translateString('길드 DPS 합계 TOP 30'),'Top 30 guilds · Total DPS');
+  assert.equal(ctx.translateString('상위 5명 DPS 합계 TOP 8'),'Top 8 guilds · Top 5 combined DPS');
+  assert.equal(ctx.translateString('길드 길드 랭킹 보기'),'길드 guild rankings');
+  assert.equal(ctx.translateString('성장 환산 보기'),'성장 equivalent stats');
+  const c=vm.createContext({location:{pathname:'/en/challengers-guild'}});
+  vm.runInContext(source.slice(source.indexOf('  function isPlayerNameContext('),source.indexOf('  var BADGE_TITLES')),c);
+  for(const href of ['/total-ranking?worldType=x&guildName=test','/info?name=test']){
+    assert.equal(c.isPlayerNameContext({parentElement:{tagName:'A',getAttribute:()=>href}}),true);
+  }
+});
+
+test('Spectrum rolls and farming EXP headers stay in context', () => {
+  const c=vm.createContext({location:{pathname:'/en/simulator/spectrum'}});
+  vm.runInContext(source.slice(source.indexOf('  function translateUpgradeFragment('),source.indexOf('  // Currency and day units')),c);
+  const fragment=(nodeValue,tagName='SPAN')=>{
+    const node={nodeValue,parentElement:{tagName}};
+    c.translateUpgradeFragment(node);
+    return node.nodeValue;
+  };
+  assert.equal(fragment('자동 강화'),'Auto-enhance');
+  assert.equal(fragment('공격력','text'),'ATT');
+  assert.equal(fragment('공격력'),'공격력');
+  assert.equal(ctx.translateString('1,054회차 강화 결과'),'Attempt 1,054');
+  c.location.pathname='/en/exp/monster';
+  assert.equal(fragment('버닝','TH'),'Burning Field');
+  assert.equal(fragment('Challenger','TH'),'Burning Field');
+  assert.equal(fragment('2.5소재','TH'),'2.5 × 30 min');
+  assert.equal(fragment('1재획','TH'),'1 × 120 min');
+  assert.equal(fragment('Challenger'),'Challenger');
+  c.location.pathname='/en/simulator/soul';
+  assert.equal(fragment('자동 강화'),'자동 강화');
+  assert.equal(fragment('버닝','TH'),'버닝');
 });

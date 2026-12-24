@@ -49,6 +49,8 @@ See the [maintenance runbook](docs/WEEKLY-MAINTENANCE.md) and [audit reports](do
 - **Current simulator and account UI:** Potential tiers, Bonus Stat efficiency, Soul Amplification, Critical Rate warnings and billboard request charges display in English. Changing values retain their original controls, and user-written messages stay untouched.
 - **DPS and equipment summaries:** Training Grounds-adjusted DPS explanations, live season/record counts, and equipment drop/meso summaries display in English.
 - **New statistics and game pages:** Sharenian Culvert and Legion Arena labels, changing scores and season headings are translated. Culvert chart labels and class rows fit desktop and phone layouts.
+- **Sacred Spectrum and Challengers Guild:** English controls, costs, roll history, DPS rankings and medal cutoffs on supported regions. MapleScouter’s region restrictions still apply.
+- **HEXA skills:** GMS skill names stay visible when MapleScouter has no icon. A dash marks missing artwork without changing skill levels or calculations.
 - **Thousands of translations added.** UI text that shipped Korean-only in English mode — menus, simulators, boss tables, tooltips, toasts — translated with proper Global MapleStory terminology (researched against official GMS names, not machine-translated).
 - **~55,000 official item/monster/map names**, built by joining KMS and GMS game data by ID, so equipment and drops from the Nexon API display *official* GMS names (몽환의 벨트 → Dreamy Belt, 어센틱심볼 → Sacred Symbol).
 - **Fixes literal/Konglish translations** the site already had — "Boss Cut" → "Boss Clear Spec", "Hunting Cut" → "Farming Spec", "Doping" → "Consumables & Buffs", "Authentic Symbol" → "Sacred Symbol", "Union" → "Legion", and hundreds more.

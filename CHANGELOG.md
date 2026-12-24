@@ -6,6 +6,15 @@ Every release must have a completed entry here before its version is published. 
 
 ## [Unreleased]
 
+## [1.7.22] - 2026-12-25
+
+- Translated Sacred Spectrum controls, costs and roll history. Long costs now fit the buttons on narrow screens.
+- Translated Challengers Guild rankings, Legion Arena notices, Hilde rewards, hunting presets and new Potential options.
+- Corrected GMS skill names, including Kanna’s Ascent, and kept the skill name visible when MapleScouter has no icon for a third HEXA skill.
+- Fixed the Burning Field and session length headings in the farming EXP calculator. Map controls and the desktop IGN search now fit at narrower widths.
+
+[Full diff](https://github.com/tomerh2001/maplescouter-enhancements/compare/v1.7.21...v1.7.22)
+
 ## [1.7.21] - 2026-12-12
 
 - Translated equipment diagnostics, upgrade paths, set-bonus comparisons, sample ranges and equipment-creation messages.
