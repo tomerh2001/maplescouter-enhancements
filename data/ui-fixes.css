@@ -218,6 +218,7 @@ html[data-msfix-route="treasure-hunter"] main .border-b.p-4 { flex-wrap: wrap; }
 html[data-msfix-route="fire"] main .flex.items-center.justify-between:has(> button),
 html[data-msfix-route="total"] main .flex.items-center.justify-between.gap-2 { flex-wrap: wrap; gap: 8px; }
 html[data-msfix-route="item"] main button.w-60 { min-width: 0; max-width: 100%; flex-shrink: 1; }
+html[lang="en"][data-msfix-route="item"] main .contents > .flex.flex-1:has(table) { min-width: 0; }
 /* Long boss phase notes stay inside the space Radix measured for the popup. */
 html[lang="en"] [data-msfix-burst-plan] {
   max-height: min(calc(100dvh - 16px), calc(var(--radix-popover-content-available-height, 100dvh) - 8px));
@@ -305,3 +306,76 @@ html[lang="en"][data-msfix-route="monster"] main .grid[class*="tablet:grid-cols-
     grid-template-columns: auto 1fr;
   }
 }
+
+/* Slash-separated equipment names have no natural break in English. */
+html[lang="en"]:is([data-msfix-route="cube"], [data-msfix-route="cube-additional"]) main p.text-text-gray-low {
+  overflow-wrap: anywhere;
+}
+html[lang="en"][data-msfix-route="timeattack"] main .flex.items-center.justify-between:has(> .flex.gap-3 > button),
+html[lang="en"][data-msfix-route="timeattack"] main .flex.gap-3:has(> button) {
+  flex-wrap: wrap;
+  gap: 8px;
+}
+html[lang="en"][data-msfix-route="roulette"] main [class~="tablet:w-64"] > [class~="gap-1.5"] > button {
+  flex: 1 1 0;
+  white-space: normal;
+  height: auto;
+  min-height: 36px;
+  padding: 6px;
+}
+html[lang="en"][data-msfix-route="soul"] main button.bg-cyan-500:has(> span.tabular-nums) {
+  flex-wrap: wrap;
+  height: auto;
+  min-height: 36px;
+  padding: 8px;
+  gap: 6px;
+}
+@media (max-width: 400px) {
+  html[lang="en"][data-msfix-route="profile-motion"] main [class~="tablet:flex-col"]:has(> [class~="tablet:order-1"]) {
+    flex-direction: column;
+  }
+  html[lang="en"][data-msfix-route="profile-motion"] main [class~="tablet:flex-col"]:has(> [class~="tablet:order-1"]) > div {
+    width: 100%;
+  }
+}
+/* Give the option selector a full row alongside its rank and remove button. */
+@media (max-width: 520px) {
+  html[lang="en"][data-msfix-route="ability"] main [class~="gap-1.5"]:has(> button.w-14 + button[role="combobox"]) {
+    display: grid;
+    grid-template-columns: 3.5rem minmax(0, 1fr) 2rem;
+  }
+  html[lang="en"][data-msfix-route="ability"] main button.w-14 + button[role="combobox"] {
+    width: 100%;
+  }
+  html[lang="en"][data-msfix-route="ability"] main button.w-14 + button[role="combobox"] + div {
+    grid-row: 2;
+    grid-column: 1 / -1;
+    justify-self: end;
+  }
+}
+
+/* MapleScouter enables desktop columns at 768px. Let the navigation
+   sit above the calculator when their combined minimum widths exceed it. */
+@media (min-width: 768px) and (max-width: 999px) {
+  html[lang="en"]:is([data-msfix-route="challenge_2"], [data-msfix-route="challenge_3"]) main [class~="tablet:flex-row"].w-full.gap-4:has(> .outline-outline-gray-med),
+  html[lang="en"][data-msfix-route="profile-motion"] main [class~="tablet:flex-row"].w-full.gap-3:has(> .rounded-2xl),
+  html[lang="en"]:is([data-msfix-route="event"], [data-msfix-route="item"], [data-msfix-route="weekly-quest"], [data-msfix-route="starforce"], [data-msfix-route="fire"]) main [class~="tablet:flex-row"].w-full:has(> .contents) {
+    flex-direction: column;
+    gap: 12px;
+  }
+  html[lang="en"]:is([data-msfix-route="challenge_2"], [data-msfix-route="challenge_3"]) main [class~="tablet:flex-row"].w-full.gap-4 > .outline-outline-gray-med,
+  html[lang="en"][data-msfix-route="profile-motion"] main [class~="tablet:flex-row"].w-full.gap-3 > .rounded-2xl {
+    width: 100%;
+  }
+  html[lang="en"]:is([data-msfix-route="event"], [data-msfix-route="item"], [data-msfix-route="weekly-quest"], [data-msfix-route="starforce"], [data-msfix-route="fire"]) main .rounded-xl.h-fit:has(> a[href$="/exp/total"], > a[href$="/simulator/cube"]) {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  }
+  html[lang="en"] main .rounded-xl.h-fit:has(> a[href$="/exp/total"]) > a { max-width: 100%; }
+  html[lang="en"]:is([data-msfix-route="hexpago"], [data-msfix-route="lucid"]) main .grid.grid-cols-2:has(> label) {
+    grid-template-columns: minmax(110px, 1fr) minmax(0, 1fr);
+    column-gap: 8px;
+  }
+}
+html[lang="en"][data-msfix-route="fire"] main label.flex.justify-between { flex-wrap: wrap; }

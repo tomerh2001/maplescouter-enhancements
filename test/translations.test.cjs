@@ -66,6 +66,7 @@ test('boss-plan translation keeps the React span attached across repeated A/B ch
     rankingSeason: () => null, translateSoulMeasure: () => false,
     translateRewardFragment: () => false, translateString: ctx.translateString, BADGE_TITLES: {},
   });
+  vm.runInContext(source.slice(source.indexOf('  function featurePath('), source.indexOf('  function isInputRoute(')), c);
   vm.runInContext(source.slice(source.indexOf('  function normKey('), source.indexOf('  var ATTRS')), c);
   vm.runInContext(source.slice(source.indexOf('  function translateTextNode('), source.indexOf('  // The farming slider')), c);
   const node = {nodeValue: ''};
@@ -225,7 +226,7 @@ test('dynamic equipment levels and stat tooltips retain their meaning', () => {
 function localeHarness(current, saved, referrer = '') {
   let redirected, value = saved;
   const ctx = vm.createContext({
-    URL, LOCALES: ['ko', 'en', 'ja', 'ch'], LS_LOCALE: 'locale',
+    URL, URLSearchParams, readSiteRegion: () => null, LOCALES: ['ko', 'en', 'ja', 'ch'], LS_LOCALE: 'locale',
     location: { pathname: current, origin: 'https://maplescouter.com', search: '?manual=true', hash: '#boss', replace: url => { redirected = url; } },
     document: { referrer },
     localStorage: { getItem: () => value, setItem: (_key, v) => { value = v; } },
@@ -237,14 +238,14 @@ function localeHarness(current, saved, referrer = '') {
 test('detailed results retain English when a native route defaults to Korean', () => {
   const h = localeHarness('/ko/result', 'en', 'https://maplescouter.com/en/input');
   assert.equal(h.ctx.restoreLocale(), true);
-  assert.equal(h.redirected(), '/en/result?manual=true#boss');
+  assert.equal(h.redirected(), '/en/gms/manual/result?manual=true#boss');
   assert.equal(h.value(), 'en');
   assert.equal(h.ctx.navigationLocale('/en/input', '/ko/result', 'en'), 'en');
 });
 
 test('deliberate language changes on the same page still work in both directions', () => {
   for (const [from, to] of [['en','ko'], ['ko','en'], ['ja','en']]) {
-    const h = localeHarness(`/${to}/input`, from, `https://maplescouter.com/${from}/input`);
+    const h = localeHarness(`/${to}/gms/manual/input`, from, `https://maplescouter.com/${from}/input`);
     const item = { textContent: {en:'English',ko:'Korean',ja:'Japanese'}[to], closest: () => ({}) };
     h.ctx.rememberLanguageChoice({ target: { closest: () => item } });
     assert.equal(h.ctx.restoreLocale(), false);
@@ -262,7 +263,7 @@ test('fresh entry and lookalike origins cannot overwrite the remembered language
 });
 
 test('first visit records the visible locale and ordinary navigation keeps it', () => {
-  const h = localeHarness('/en/input', null);
+  const h = localeHarness('/en/gms/manual/input', null);
   assert.equal(h.ctx.restoreLocale(), false);
   assert.equal(h.value(), 'en');
   assert.equal(h.ctx.navigationLocale('/en/input', '/en/base', 'en'), 'en');
@@ -520,7 +521,8 @@ test('DPS curves retain cooldown thresholds and record counts', () => {
 });
 
 test('DPS season rows and equipment abbreviations preserve React nodes and scope', () => {
-  const c=vm.createContext({location:{pathname:'/en/manual/result'}});
+  const c=vm.createContext({location:{pathname:'/en/gms/manual/result'}});
+  vm.runInContext(source.slice(source.indexOf('  function featurePath('),source.indexOf('  function isInputRoute(')),c);
   vm.runInContext(source.slice(source.indexOf('  var dpsSeasons'),source.indexOf('  // New statistics pages')),c);
   let writes=0;
   const parts=['5','기 · 신뢰 기록 ','1,234','건'].map(value=>({nodeType:3,get nodeValue(){return value},set nodeValue(v){writes++;value=v}}));
@@ -596,6 +598,14 @@ test('billboard amount units stay scoped and preserve live number nodes', () => 
   const amount={nodeValue:'90,000원',parentElement:parent};assert.equal(c.translateBillboardAmount(amount),true);assert.equal(amount.nodeValue,'90,000 KRW');
   unit.nodeValue='원';dialog.textContent='Unrelated dialog';assert.equal(c.translateBillboardAmount(unit),false);
   dialog.textContent='Billboard request';c.location.pathname='/en/input';assert.equal(c.translateBillboardAmount(unit),false);
+  c.location.pathname='/en/donate';
+  for (const days of ['1','3','7','15']) {
+    value.nodeValue=days;
+    unit.nodeValue='일';
+    assert.equal(c.translateBillboardAmount(unit),true);
+    assert.equal(unit.nodeValue,days==='1'?' day':' days');
+    assert.equal(value.nodeValue,days);
+  }
 });
 
 test('billboard user messages remain untouched by the UI translator', () => {
@@ -731,4 +741,52 @@ test('Spectrum rolls and farming EXP headers stay in context', () => {
   c.location.pathname='/en/simulator/soul';
   assert.equal(fragment('자동 강화'),'자동 강화');
   assert.equal(fragment('버닝','TH'),'버닝');
+});
+
+test('retired bookmarks use the saved language and manual region without losing the query or hash', () => {
+  for (const path of ['/ko/input','/ko/manual/input/', '/ko/manual/hexa', '/ko/optimizer','/ko/result']) {
+    const h = localeHarness(path,'en');
+    h.ctx.readSiteRegion = () => ({region:'jms'});
+    const page = path.split('/').filter(Boolean).pop();
+    assert.equal(h.ctx.restoreLocale(),true);
+    assert.equal(h.redirected(),'/en/jms/manual/'+page+'?manual=true#boss');
+  }
+  for (const path of ['/en/result','/en/hexa','/en/optimizer','/en/manual/input/history','/en/jms/manual/result','/en/gms/manual/input']) {
+    const h = localeHarness(path,'en');
+    h.ctx.location.search = '?name=Example';
+    assert.equal(h.ctx.restoreLocale(),false,path);
+    assert.equal(h.redirected(),undefined);
+  }
+});
+
+test('December 31 labels preserve placeholders, combat values and replay names', () => {
+  for (const [ko,en] of Object.entries(read('data/overrides/2026-12-31.json'))) {
+    assert.equal(patch[ko],en);
+    assert.equal(ctx.translateString(ko),en);
+    assert.doesNotMatch(en,/[가-힣]/);
+    assert.deepEqual(en.match(/{{\w+}}/g),ko.match(/{{\w+}}/g));
+  }
+  for (const [ko,en] of [
+    ['10만 근처 표본 (9.5만~10.5만 · 옆 구간 가중 반영)','Samples near 100,000 (95,000–105,000 · Weighted nearby ranges)'],
+    ['10만 근처 표본 (표본 부족) · 전사 직업군 (1,234명) · 모자·무기·보조·엠블렘은 히어로 기록 우선','Samples near 100,000 (Insufficient samples) · Warrior (1,234) · Prefer Hero records for hat, weapon, secondary and emblem'],
+    ['챌린저스 기준으로는 12.5만 이상 표본이 부족합니다. 더 높은 구간은 기준 서버를 「일반」으로 바꿔 확인해 보세요.','On Challengers, 125,000 and above lack samples. Switch the reference server to Normal for higher ranges.'],
+    ['DPS 순서(관리자) · 가나 7기(2026-12-27) 리플레이 · 지금 레벨에서 시작 · 기운 1개당 DPS 상승이 큰 순','DPS order (admin) · 가나 · Season 7 (2026-12-27) · Current level · Highest DPS gain per Sol Erda first'],
+    ['어센트(120초 3번째 / 1사이클 1번째), Origin(120초 2번째 / 1사이클 4번째)','Ascent (120s #3 / 1 cycle #1), Origin (120s #2 / 1 cycle #4)'],
+    ['펫장비 프리셋이 "마력" 세팅으로 되어있습니다. 현재 캐릭터와 다른 것 같습니다.','Pet equipment is set for Magic Attack. Check the preset for this character.'],
+    ['API 갱신 세팅기준 보스세팅 크리티컬 확률이 99.5%입니다.(경고문과 달리 인게임이 100%라면 캐시샵 접속 후 갱신 버튼을 눌러주세요.)','Critical Rate at the last API refresh (Bossing): 99.5%. If the in-game value is 100%, enter the Cash Shop, then refresh.'],
+  ]) assert.equal(ctx.translateString(ko),en,ko);
+});
+
+test('Ren translates only in class labels on the two ranking pages', () => {
+  const c=vm.createContext({location:{pathname:'/en/challenge_2'}});
+  vm.runInContext(source.slice(source.indexOf('  function translateStatisticsFragment('),source.indexOf('  function translateDurationFragment(')),c);
+  for (const path of ['/en/challenge_2','/en/punchking-season3']) {
+    c.location.pathname=path;
+    const node={nodeValue:'렌',parentElement:{closest:()=>true,matches:()=>false}};
+    assert.equal(c.translateStatisticsFragment(node),false);
+    assert.equal(node.nodeValue,'렌');
+    node.parentElement.matches=()=>true;
+    assert.equal(c.translateStatisticsFragment(node),true);
+    assert.equal(node.nodeValue,'Ren');
+  }
 });

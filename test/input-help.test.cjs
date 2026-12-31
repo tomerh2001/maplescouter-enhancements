@@ -15,12 +15,12 @@ function env() {
 const ctx=env();
 test('manual workspace routes share help and picker behavior without changing unrelated paths',()=>{
   const c=env();
-  for(const locale of ['en','ko','ja','ch']) for(const page of ['input','result','hexa','optimizer']) {
-    assert.equal(c.featurePath(`/${locale}/manual/${page}`),`/${locale}/${page}`);
-    c.location.pathname=`/${locale}/manual/${page}`;
+  for(const locale of ['en','ko','ja','ch']) for(const region of ['', 'gms/', 'jms/']) for(const page of ['input','result','hexa','optimizer']) {
+    assert.equal(c.featurePath(`/${locale}/${region}manual/${page}`),`/${locale}/${page}`);
+    c.location.pathname=`/${locale}/${region}manual/${page}`;
     assert.equal(c.isInputRoute(),page==='input');
   }
-  for(const path of ['/en/manual/input-extra','/en/manual/input/history','/en/manual/simulator','/manual/input']) {
+  for(const path of ['/en/kms/manual/input','/en/gms/input','/en/jms/manual/input/other','/en/manual/input-extra','/en/manual/input/history','/en/manual/simulator','/manual/input']) {
     assert.equal(c.featurePath(path),path);c.location.pathname=path;assert.equal(c.isInputRoute(),false);
   }
   c.location.pathname='/en/input/';assert.equal(c.isInputRoute(),true);

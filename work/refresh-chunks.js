@@ -20,8 +20,11 @@ async function main() {
   const pages = {}, chunks = new Set(), routeMap = {}, failures = [];
   const home = await get(origin+'/en');
   fs.writeFileSync(path.join(W,'home.html'),home);
-  const routes = new Set(['/', '/sitemap', '/input', '/result', '/hexa', '/starforce', '/boss-data',
-    '/manual/input', '/manual/result', '/manual/hexa', '/manual/optimizer', ...Object.values(oldMap)]);
+  const routes = new Set(['/', '/sitemap', '/result', '/hexa', '/starforce', '/boss-data',
+    ...Object.values(oldMap).filter(path => !/^\/(?:input|manual\/(?:input|result|hexa|optimizer))\/?$/.test(path))]);
+  for (const region of ['gms', 'jms']) {
+    for (const page of ['input', 'result', 'hexa', 'optimizer']) routes.add('/'+region+'/manual/'+page);
+  }
   for (const m of home.matchAll(/href="\/en(\/[^"?#]*)?/g)) routes.add(m[1] || '/');
   async function page(route) {
     if (!/^\/[a-z0-9/_-]*$/i.test(route)) return;

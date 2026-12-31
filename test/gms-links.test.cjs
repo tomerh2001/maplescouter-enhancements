@@ -6,6 +6,7 @@ const src = fs.readFileSync('src/maplescouter-en-fix.user.js', 'utf8');
 const maxCatalog = JSON.parse(fs.readFileSync('data/link-max-levels.json', 'utf8'));
 const ctx = vm.createContext({ URLSearchParams, data: () => ({linkMaxLevels:maxCatalog}), translateString: x => x });
 vm.runInContext(src.slice(src.indexOf('  var GMS_LINKS ='), src.indexOf('  function readNativeLinkRows(')), ctx);
+vm.runInContext(src.slice(src.indexOf('  function featurePath('),src.indexOf('  function isInputRoute(')),ctx);
 const eff = { dmgeff1: .001, cridmgeff1: .003, mainStatPereff1: .002 };
 const input = (stat = {}, region = {}) => ({ isGMS: true, stat: { myClass: '은월', critical: '100', criticalDmg: '60', ...stat }, ...region });
 const rows = (us = input(), upgrade = false, info = null, e = eff, cls = null) => ctx.gmsLinkEstimates(us, info, e, upgrade, cls);
@@ -93,8 +94,8 @@ test('new manual result routes use the calculated manual result without a query 
   const api={userStat:input({myClass:'아델'}),userApiData:{settings:{now_link:[]}},simulatorData:{specEfficiency:eff}};
   ctx.siteRefs={manualStore:{getState:()=>({result:manual})},characterStore:{getState:()=>({searchResult:api})}};
   for (const locale of ['en','ko','ja','ch']) {
-    for (const suffix of ['', '/']) {
-      ctx.location={pathname:`/${locale}/manual/result${suffix}`,search:''};
+    for (const region of ['', 'gms/', 'jms/']) for (const suffix of ['', '/']) {
+      ctx.location={pathname:`/${locale}/${region}manual/result${suffix}`,search:''};
       assert.equal(ctx.gmsLinkContext().us,manual.userStat);
       assert.equal(ctx.gmsLinkContext().info,null);
     }

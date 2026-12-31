@@ -6,6 +6,16 @@ Every release must have a completed entry here before its version is published. 
 
 ## [Unreleased]
 
+## [1.7.23] - 2026-12-31
+
+- Restored the Character picker, autosave, calculation feedback and GMS Link Skill suggestions on the new regional manual pages. Old manual bookmarks now open the matching GMS or JMS page.
+- Fixed the English region switch button on manual pages. Changing regions no longer saves the new region over the previously selected character.
+- Translated HEXA replay comparisons, gear upgrade recommendations, Challengers guild rankings, saved buff messages and Hilde damage estimates.
+- Fixed clipped controls on phones in Time Attack, Roulette, Profile Motion, both cube simulators, Inner Ability and Soul Amplification.
+- Fixed tablet layouts for challenge rankings, EXP calculators, Star Force, Rebirth Flames, Hexpago and Lucid. Translated billboard fees and corrected Ren’s ranking labels.
+
+[Full diff](https://github.com/tomerh2001/maplescouter-enhancements/compare/v1.7.22...v1.7.23)
+
 ## [1.7.22] - 2026-12-25
 
 - Translated Sacred Spectrum controls, costs and roll history. Long costs now fit the buttons on narrow screens.

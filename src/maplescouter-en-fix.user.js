@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         MapleScouter Enhancements
 // @namespace    https://github.com/tomerh2001/maplescouter-en-fix
-// @version      1.7.22
+// @version      1.7.23
 // @description  Full GMS English for maplescouter.com, a character picker with auto-save, cloud sync by IGN and history on the Character page, and it remembers your language and server and removes ads.
 // @author       tomerh2001
 // @license      MIT
@@ -68,6 +68,22 @@
     if (loc) { try { localStorage.setItem(LS_LOCALE, loc); } catch (e) {} }
   }
 
+  // Old manual bookmarks now return a 404. Leave ordinary character lookups
+  // and explicit regional URLs alone, including the site's region switch prompt.
+  function restoreManualBookmark(locale) {
+    if (!locale) return false;
+    var path = location.pathname.slice(locale.length + 1);
+    var match = path.match(/^\/(?:(input)|manual\/(input|result|hexa|optimizer))\/?$/);
+    if (!match && new URLSearchParams(location.search).get('manual') === 'true') {
+      match = path.match(/^\/(result|hexa|optimizer)\/?$/);
+    }
+    if (!match) return false;
+    var page = match[2] || match[1];
+    var region = (readSiteRegion() || {}).region === 'jms' ? 'jms' : 'gms';
+    location.replace('/' + locale + '/' + region + '/manual/' + page + location.search + location.hash);
+    return true;
+  }
+
   // The site 307-redirects every fresh visit to /ko before any client script runs,
   // so we can never observe the unprefixed URL. Restore the saved choice before
   // boot. The language menu records deliberate changes before navigation starts.
@@ -76,7 +92,9 @@
     if (!cur) return false; // pre-redirect page; the server will bounce us to /ko
     var saved = null;
     try { saved = localStorage.getItem(LS_LOCALE); } catch (e) {}
-    if (saved && LOCALES.indexOf(saved) !== -1 && saved !== cur) {
+    var wanted = navigationLocale(null, location.pathname, saved);
+    if (restoreManualBookmark(wanted)) return true;
+    if (wanted !== cur) {
       var rest = location.pathname.replace(/^\/(ko|en|ja|ch)(?=\/|$)/, '');
       location.replace('/' + saved + rest + location.search + location.hash);
       return true;
@@ -400,14 +418,34 @@
     if (roster) return '· Total for the top ' + roster[1];
     var namedLink = t.match(/^(.+) (길드 랭킹|환산) 보기$/);
     if (namedLink) return namedLink[1] + (namedLink[2] === '길드 랭킹' ? ' guild rankings' : ' equivalent stats');
-    var apiCritical = t.match(/^API 갱신 세팅기준(?:\((.+)\))? 크리티컬 확률이 ([\d.]+)%입니다\.\(경고문과 달리 인게임이 100%라면 캐시샵 접속 후 갱신 버튼을 눌러주세요\.\)$/);
+    var pet = t.match(/^펫장비 프리셋이 "(공격력|마력)" 세팅으로 되어있습니다\. 현재 캐릭터와 다른 것 같습니다\.$/);
+    if (pet) return 'Pet equipment is set for ' + d.dict[pet[1]] + '. Check the preset for this character.';
+    var apiCritical = t.match(/^API 갱신 세팅기준(?:\s*\(([^)]+)\)|\s+(드메세팅|사냥세팅|보스세팅))? 크리티컬 확률이 ([\d.]+)%입니다\.\(경고문과 달리 인게임이 100%라면 캐시샵 접속 후 갱신 버튼을 눌러주세요\.\)$/);
+    var setting = apiCritical && (apiCritical[1] || apiCritical[2]);
     if (apiCritical) return 'Critical Rate at the last API refresh' +
-      (apiCritical[1] ? ' (' + (d.dict[apiCritical[1]] || apiCritical[1]) + ')' : '') + ': ' + apiCritical[2] +
+      (setting ? ' (' + (d.dict[setting] || setting) + ')' : '') + ': ' + apiCritical[3] +
       '%. If the in-game value is 100%, enter the Cash Shop, then refresh.';
-    var sample = t.match(/^([\d,.]+)만 근처 표본 \((?:([\d,.]+)만~([\d,.]+)만|(표본 부족))( · 표본 적음)?\)$/);
+    // These labels are assembled before React renders them as one text node.
+    var cutoff = t.match(/^(지금 조건으로는 |챌린저스 기준으로는 )?([\d,.]+만)( 이상은? 표본이 부족합니다\..*)$/);
+    if (cutoff && d.dict[cutoff[3]]) return (d.dict[cutoff[1]] || '') + koreanNumberToEnglish(cutoff[2]) + d.dict[cutoff[3]];
+    var comparison = t.match(/^(.+) · (.+) 직업군 \(([\d,]+명|표본 부족)\) · 모자·무기·보조·엠블렘은 (.+) 기록 우선$/);
+    if (comparison) return (builtinRules(comparison[1], d) || d.dict[comparison[1]] || comparison[1]) + ' · ' +
+      (d.dict[comparison[2]] || comparison[2]) + ' (' + (comparison[3] === '표본 부족' ? 'Insufficient samples' : comparison[3].slice(0,-1)) +
+      ') · Prefer ' + (d.dict[comparison[4]] || comparison[4]) + ' records for hat, weapon, secondary and emblem';
+    var replay = t.match(/^DPS 순서\(관리자\) · (.+) (\d+)기\(([\d-]*)\) 리플레이 · (지금 레벨|리플레이 당시 레벨)에서 시작 · 기운 1개당 DPS 상승이 큰 순$/);
+    if (replay) return 'DPS order (admin) · ' + replay[1] + ' · Season ' + replay[2] + (replay[3] ? ' (' + replay[3] + ')' : '') +
+      ' · ' + d.dict[replay[4]] + ' · Highest DPS gain per Sol Erda first';
+    if (t.indexOf('번째 / 1사이클 ') >= 0) {
+      var prefix = /^두 기준이 갈리는 코어: /;
+      return (prefix.test(t) ? 'Nodes ranked differently: ' : '') + t.replace(prefix, '')
+        .replace(/(^|, )([^,]+?)\(120초 (\d+)번째 \/ 1사이클 (\d+)번째\)/g, function (_, sep, name, burst, cycle) {
+          return sep + (d.dict[name] || name) + ' (120s #' + burst + ' / 1 cycle #' + cycle + ')';
+        });
+    }
+    var sample = t.match(/^([\d,.]+)만 근처 표본 \((?:([\d,.]+)만~([\d,.]+)만|(표본 부족))( · (?:표본 적음|옆 구간 가중 반영))?\)$/);
     if (sample) return 'Samples near ' + koreanNumberToEnglish(sample[1] + '만') + ' (' +
       (sample[4] ? 'Insufficient samples' : koreanNumberToEnglish(sample[2] + '만') + '–' + koreanNumberToEnglish(sample[3] + '만')) +
-      (sample[5] ? ' · Small sample' : '') + ')';
+      (sample[5] === ' · 옆 구간 가중 반영' ? ' · Weighted nearby ranges' : sample[5] ? ' · Small sample' : '') + ')';
     var flameReference = t.match(/^1추 환산 \(실제 (?:([2-7])추|(공마추옵 없음))\)$/);
     if (flameReference) return 'Flame 1 equivalent (actual: ' + (flameReference[1] ? 'Flame ' + flameReference[1] : 'No ATT/MATT Bonus Stats') + ')';
     var levelAdjusted = t.match(/^렙제 보정 \(보정 전 ([\d,]+)급\)$/);
@@ -1373,6 +1411,7 @@
   function translateTextNode(node) {
     var v = node.nodeValue;
     if (!v || inOwnUi(node)) return;
+    if (v === 'Switch to KMS' && fixManualRegionButton(node)) return;
     if (/^\/en\/game\/draw\/?$/.test(location.pathname) && v === '표' && node.parentElement && /draw pool|추첨 풀/.test(node.parentElement.textContent)) {
       node.nodeValue = ' entries'; return;
     }
@@ -1448,6 +1487,12 @@
   // Currency and day units are ambiguous outside this request dialog. Keep
   // each React-owned value node in place so changing the duration still works.
   function translateBillboardAmount(node) {
+    if (/^\/en\/donate\/?$/.test(location.pathname) && node.nodeValue === '일' && node.parentElement.closest('main')) {
+      var count = node.previousSibling;
+      if (!count || count.nodeType !== 3 || !/^\d+$/.test(count.nodeValue)) return false;
+      node.nodeValue = count.nodeValue === '1' ? ' day' : ' days';
+      return true;
+    }
     if (!/^\/en\/info\/?$/.test(location.pathname)) return false;
     var p = node.parentElement, dialog = p && p.closest('[role="dialog"]');
     if (!dialog || !/전광판 신청|Billboard request/i.test(dialog.textContent)) return false;
@@ -1467,7 +1512,7 @@
   // record count and unit. Retain their identities when either number changes.
   var dpsSeasons = new WeakSet();
   function translateDpsFragment(node) {
-    if (!/^\/en\/(?:manual\/)?(?:result|info)\/?$/.test(location.pathname)) return false;
+    if (!/^\/en\/(?:result|info)\/?$/.test(featurePath(location.pathname))) return false;
     var p = node.parentElement;
     if (!p || p.tagName !== 'DD' || !p.closest('dl')) return false;
     var parts = p.childNodes;
@@ -1497,6 +1542,12 @@
     var p = node.parentElement;
     if (!p || !p.closest('main')) return false;
     var season = node.nodeValue.match(/^시즌 (\d+)$/);
+    if (node.nodeValue === '렌' && (
+        (/^\/en\/challenge_2\/?$/.test(location.pathname) && p.matches('span.w-20')) ||
+        (/^\/en\/punchking-season3\/?$/.test(location.pathname) && p.matches('div.inline-flex.self-stretch.font-semibold')))) {
+      node.nodeValue = 'Ren';
+      return true;
+    }
     if (season && /^\/en\/game\/union-duel\/?$/.test(location.pathname)) { node.nodeValue = 'Season ' + season[1]; return true; }
     var labels = /^\/en\/culvert\/?$/.test(location.pathname) ? {'명':' chars', '렌':'Ren'} :
       /^\/en\/game\/union-duel\/?$/.test(location.pathname) ? {'점':'pt', '다이아':'Diamond', 'MVP Diamond':'Diamond'} : null;
@@ -1897,7 +1948,8 @@
     }).filter(function (s) { return s && Number.isFinite(s.value) && s.value >= 0; });
   }
   function gmsLinkContext() {
-    var manual = /^\/(ko|en|ja|ch)\/manual\/result\/?$/.test(location.pathname) || new URLSearchParams(location.search).get('manual') === 'true';
+    var path = featurePath(location.pathname);
+    var manual = (path !== location.pathname && /\/result\/?$/.test(path)) || new URLSearchParams(location.search).get('manual') === 'true';
     var store = manual ? siteRefs.manualStore : siteRefs.characterStore;
     if (!store) return null;
     var st = store.getState();
@@ -1984,7 +2036,7 @@
   }
   function ensureGmsLinks() {
     var ctx = gmsLinkContext();
-    if (!/\/result$/.test(location.pathname) || pathLocale() !== 'en' || !ctx || !ctx.us.isGMS || ctx.us.isTMS || ctx.us.isJMS || ctx.us.isMSEA) { clearGmsLinkView(); return; }
+    if (!/\/result\/?$/.test(location.pathname) || /\/jms\/manual\//.test(location.pathname) || pathLocale() !== 'en' || !ctx || !ctx.us.isGMS || ctx.us.isTMS || ctx.us.isJMS || ctx.us.isMSEA) { clearGmsLinkView(); return; }
     var checkbox = document.getElementById('380-boss-checkbox');
     var header = checkbox && checkbox.parentElement && checkbox.parentElement.parentElement;
     var panel = header && header.parentElement;
@@ -2586,7 +2638,28 @@
 
   /* -- support both the original pages and the site's separate manual workspace ------ */
   function featurePath(pathname) {
-    return pathname.replace(/^\/(ko|en|ja|ch)\/manual\/(input|result|hexa|optimizer)(\/?$)/, '/$1/$2$3');
+    return pathname.replace(/^\/(ko|en|ja|ch)\/(?:(?:gms|jms)\/)?manual\/(input|result|hexa|optimizer)(\/?$)/, '/$1/$2$3');
+  }
+  // The shared gate hardcodes both the label and the click action to KMS,
+  // even on GMS/JMS-only pages. Keep ordinary KMS gates unchanged.
+  function manualRegion() {
+    var match = location.pathname.match(/^\/(?:en|ko|ja|ch)\/(gms|jms)\/manual\/(?:input|result|hexa|optimizer)\/?$/);
+    return match && match[1];
+  }
+  function fixManualRegionButton(node) {
+    var region = manualRegion(), button = node.parentElement;
+    if (!region || !button || button.tagName !== 'BUTTON' || !button.closest('main') || !siteRefs.regionStore) return false;
+    node.nodeValue = 'Switch to ' + region.toUpperCase();
+    button.addEventListener('click', switchManualRegion, true);
+    return true;
+  }
+  function switchManualRegion(event) {
+    var region = manualRegion();
+    if (!region || event.currentTarget.textContent !== 'Switch to ' + region.toUpperCase()) return;
+    event.preventDefault();
+    event.stopPropagation();
+    siteRefs.regionStore.getState().setRegion(region);
+    backupRegion();
   }
   function isInputRoute() { return /^\/(ko|en|ja|ch)\/input\/?$/.test(featurePath(location.pathname)); }
   var manualNavLayout = new WeakMap();
@@ -3462,6 +3535,11 @@
     if (!s || !slot || !slot.data) return false;
     var d = clone(slot.data);
     var region = regionForPreset(d);
+    var workspace = manualRegion();
+    if (workspace && region && region !== 'gms' && region !== 'jms') {
+      toastErr('Manual input is only available for GMS and JMS. This preset is for ' + region.toUpperCase() + '.');
+      return false;
+    }
     if (region) {
       var rs = siteRefs.regionStore && siteRefs.regionStore.getState();
       var current = rs ? rs.region : (readSiteRegion() || {}).region;
@@ -3475,6 +3553,9 @@
     }
     cloud.lastLoaded = d;
     try { s.ms.getState().loadDraft(d); } catch (e) { toastErr('Could not load the character'); return false; }
+    if (workspace && region && workspace !== region) {
+      location.assign('/' + pathLocale() + '/' + region + '/manual/input');
+    }
     return true;
   }
   function setSelected(key, load, quiet) {
@@ -3482,11 +3563,11 @@
     if (!slot) return false;
     // A pending autosave still belongs to the old character: write it before the form changes.
     if (cloud.saveTimer && cloud.selected && cloud.selected.key !== key) flushAutosave();
+    if (load && !loadIntoForm(key)) return false;
     var b = cloud.bindings[key];
     cloud.selected = { key: key, ign: b ? b.ign : null, label: slot.label || '', savedAt: slot.savedAt || null };
     if (!slot.label && !slot.savedAt) cloud.selected.hash = hashData(slot.data);   // see slotMatchesSel
     saveBindings();
-    if (load && !loadIntoForm(key)) return false;
     renderTrigger(); updateIcon();
     if (!quiet) toastOk((load ? 'Loaded ' : 'Selected ') + slotName(key, slot));
     if (b && b.ign) { cloud.pollDelay = POLL_MS; checkRemote(key, null, FOCUS_CHECK_GAP_MS); startPolling(); }
@@ -3512,6 +3593,14 @@
       if (hashData(map[keys[i]].data) === h) { setSelected(keys[i], false, true); return; }
     }
     if (strict && cur) deselect('Inputs no longer match ' + slotName(cur, map[cur]) + '. Pick a character to resume saving.');
+  }
+
+  // Both workspaces share one draft. The site rewrites its region flags on
+  // mount without incrementing draftVersion. Never save that into the old slot.
+  function changedDraftRegion(draft) {
+    var key = selectedKey(), slot = key && presetMap()[key];
+    var saved = slot && regionForPreset(slot.data), current = regionForPreset(draft);
+    return !!(saved && current && saved !== current);
   }
 
   /* -- auto-save: the draft goes into the selected slot 500 ms after the last change ------ */
@@ -3547,6 +3636,7 @@
     cloud.saveTimer = null;
     var key = selectedKey(); if (!key) return;
     var d = currentDraft(); if (!d || !presetDataOk(d)) return;
+    if (changedDraftRegion(d)) { resolveSelectionFromDraft(d, true); return; }
     var slot = presetMap()[key]; if (!slot) return;
     if (hashData(slot.data) === hashData(d)) return;
     if (!writeDraftToSlot(key, d)) return;
@@ -3574,7 +3664,7 @@
     var structural = s.draftVersion !== prev.draftVersion;
     if (structural) { setTimeout(ensureCharPicker, 0); setTimeout(ensureCharPicker, 250); setTimeout(ensureCharPicker, 900); }
     if (s.draftStat === cloud.lastLoaded) { updateIcon(); return; }   // our own load echoing back
-    if (structural) { resolveSelectionFromDraft(s.draftStat, true); updateIcon(); return; }
+    if (structural || changedDraftRegion(s.draftStat)) { resolveSelectionFromDraft(s.draftStat, true); updateIcon(); return; }
     if (cloud.saveTimer) clearTimeout(cloud.saveTimer);
     cloud.saveTimer = setTimeout(autosaveTick, AUTOSAVE_MS);
     updateIcon();
@@ -3588,7 +3678,8 @@
     var s = cloudStores(); if (!s) return false;
     cloud.subscribed = true;
     reconcileBindings();
-    resolveSelectionFromDraft(currentDraft(), false);
+    var draft = currentDraft();
+    resolveSelectionFromDraft(draft, changedDraftRegion(draft));
     try { noteResult(s.ms.getState().result); } catch (e) {}
     try { s.ms.subscribe(onDraftChange); } catch (e) {}
     try { s.ps.subscribe(onPresetChange); } catch (e) {}
@@ -4639,9 +4730,9 @@
 
   /* ---------------- boot ---------------------------------------------------------------- */
 
+  restoreRegion();
   if (restoreLocale()) return; // redirecting; nothing else to do on this load
   document.addEventListener('click', rememberLanguageChoice, true);
-  restoreRegion();
   hookWebpack();
   loadBindings();            // cloud character bindings (needed by the export hook below)
   installExportEnricher();   // Save-as-JSON files of linked presets carry "ign"
@@ -4670,6 +4761,7 @@
     try { saved = localStorage.getItem(LS_LOCALE); } catch (e) {}
     var wanted = navigationLocale(lastNavigationPath, location.pathname, saved);
     lastNavigationPath = location.pathname;
+    if (pathLocale() && restoreManualBookmark(wanted)) return;
     if (wanted && wanted !== pathLocale()) {
       location.replace('/' + wanted + location.pathname.replace(/^\/(ko|en|ja|ch)(?=\/|$)/, '') + location.search + location.hash);
       return;

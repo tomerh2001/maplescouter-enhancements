@@ -122,12 +122,13 @@ function regionHarness(region = 'kms') {
   const state = { region, setRegion(value) { events.push(`region:${value}`); this.region = value; } };
   let loaded;
   const ctx = vm.createContext({
-    cloud: {}, siteRefs: { regionStore: { getState: () => state } },
+    location: { pathname: '/en/input' }, cloud: {}, siteRefs: { regionStore: { getState: () => state } },
     cloudStores: () => ({ ms: { getState: () => ({ loadDraft: d => { loaded = d; events.push(`load:${state.region}`); } }) } }),
     presetMap: () => ({ '1': { data } }), clone: value => JSON.parse(JSON.stringify(value)),
     backupRegion: () => events.push('backup'), readSiteRegion: () => ({ region: state.region }),
     toastErr: text => events.push(text),
   });
+  vm.runInContext(section('  function manualRegion(', '  function isInputRoute('), ctx);
   vm.runInContext(section('  function regionForPreset(', '  function setSelected('), ctx);
   return { ctx, data, events, state, loaded: () => loaded };
 }
@@ -345,4 +346,62 @@ test('storage reloads preserve this tabs completed check only when cloud stamps 
   stored = JSON.parse(JSON.stringify(stored)); stored['1'].remoteUpdatedAt = 'updated';
   h.ctx.loadBindings(); assert.equal(h.ctx.syncInfo().state, 'checking');
   assert.equal(h.requests.length, 1, 'storage notifications do not cause cross-tab request loops');
+});
+
+test('manual gates switch to the URL region and leave ordinary KMS prompts alone', () => {
+  for (const region of ['gms','jms']) {
+    const {ctx,events} = regionHarness();
+    let click;
+    const button = { tagName:'BUTTON', closest:()=>true, addEventListener(type,handler){click=handler;} };
+    const node = { nodeValue:'Switch to KMS',parentElement:button };
+    ctx.location.pathname='/en/challengers-guild';
+    assert.equal(ctx.fixManualRegionButton(node),false);
+    ctx.location.pathname='/en/'+region+'/manual/optimizer';
+    assert.equal(ctx.fixManualRegionButton(node),true);
+    assert.equal(node.nodeValue,'Switch to '+region.toUpperCase());
+    button.textContent=node.nodeValue;
+    click({currentTarget:button,preventDefault(){},stopPropagation(){events.push('stop');}});
+    assert.deepEqual(events,['stop','region:'+region,'backup']);
+  }
+});
+
+test('loading a regional JSON preset uses its own draft and the matching input URL', () => {
+  const {ctx,events,data,loaded} = regionHarness('jms');
+  vm.runInContext(section('  function isLegacyExport(', '  function conformTo(') +
+    section('  function nativePresetJson(', '  function autoPresetLabel(') + section('  var IGN_RE =','  var AUTOSAVE_MS'),ctx);
+  ctx.location={pathname:'/en/jms/manual/input',assign:path=>events.push(path)};
+  ctx.pathLocale=()=> 'en';
+  const preset=ctx.parsePresetFile(ctx.nativePresetJson({label:'Audit',savedAt:null,data})).presets[0];
+  ctx.presetMap=()=>({'1':preset});
+  assert.equal(ctx.loadIntoForm('1'),true);
+  assert.deepEqual(events,['region:gms','backup','load:gms','/en/gms/manual/input']);
+  assert.equal(loaded().stat.level,'292');
+  assert.equal(loaded().isGMS,true);
+  assert.equal(ctx.parsePresetFile('broken JSON'),null);
+});
+
+test('a header region change cannot autosave or upload a different region into the selected slot', () => {
+  const {ctx,data}=regionHarness('gms');
+  const draft={...data,isGMS:false,isJMS:true,stat:{level:'284'}};
+  const calls=[];
+  Object.assign(ctx,{selectedKey:()=> '1',currentDraft:()=>draft,presetDataOk:()=>true,
+    resolveSelectionFromDraft:(d,strict)=>calls.push([d.stat.level,strict]),updateIcon(){},invalidateManualCalculations(){},
+    writeDraftToSlot:()=>assert.fail('cross-region save'),scheduleAutoUpload:()=>assert.fail('cross-region upload')});
+  vm.runInContext(section('  function changedDraftRegion(', '  function onPresetChange('),ctx);
+  ctx.onDraftChange({draftStat:draft,draftVersion:3},{draftStat:data,draftVersion:3});
+  ctx.flushAutosave();
+  assert.deepEqual(calls,[['284',true],['284',true]]);
+  assert.equal(ctx.changedDraftRegion({...data,stat:{level:'293'}}),false);
+  assert.equal(data.stat.level,'292');
+});
+
+test('failed load cannot replace the active selection or change the header', () => {
+  const {ctx,data,state}=regionHarness('jms');
+  ctx.location.pathname='/en/jms/manual/input';
+  data.isGMS=false;
+  ctx.cloud.selected={key:'2'};
+  vm.runInContext(section('  function setSelected(', '  function deselect('),ctx);
+  assert.equal(ctx.setSelected('1',true),false);
+  assert.equal(ctx.cloud.selected.key,'2');
+  assert.equal(state.region,'jms');
 });

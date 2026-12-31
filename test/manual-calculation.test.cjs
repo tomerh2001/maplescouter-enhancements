@@ -17,13 +17,13 @@ function env() {
   const store = { draftStat: draft, setDraftStat(value) { this.draftStat = value; } };
   const ctx = vm.createContext({
     Promise, WeakSet, Map, Set, Error, Number, Object, Array, DEBUG_REFS: true,
-    siteRefs: { manualStore: { getState: () => store } }, location: { pathname: '/en/input' },
+    siteRefs: { manualStore: { getState: () => store } }, location: { pathname: '/en/gms/manual/input' },
     document: { body: null }, data: () => ({ i18nPatch: {}, dict: {} }),
     hashData: value => JSON.stringify(value),
     setTimeout(fn, delay) { const id = ++sequence; timers.set(id, { at: clock + delay, fn }); return id; },
     clearTimeout(id) { timers.delete(id); }
   });
-  ctx.isInputRoute = () => /^\/(ko|en|ja|ch)\/(manual\/)?input\/?$/.test(ctx.location.pathname);
+  vm.runInContext(source.slice(source.indexOf('  function featurePath('),source.indexOf('  var manualNavLayout')),ctx);
   vm.runInContext(section, ctx);
   return {
     ctx, store, timers,
@@ -170,7 +170,8 @@ test('route changes dispose requests even when returning to the same input URL',
 test('same-path router history maintenance preserves an in-flight native preview', async () => {
   const { ctx, store } = env(), pending = deferred();
   Object.assign(ctx, {
-    localStorage: { getItem: () => 'en' }, LS_LOCALE: 'locale', lastNavigationPath: '/en/input',
+    localStorage: { getItem: () => 'en' }, LS_LOCALE: 'locale', lastNavigationPath: ctx.location.pathname,
+    restoreManualBookmark: () => false,
     navigationLocale: () => 'en', pathLocale: () => 'en', saveLocale() {}, backupRegion() {}, applyRouteGate() {},
     schedulePickerMount() {}, revealManualTab() {}
   });
